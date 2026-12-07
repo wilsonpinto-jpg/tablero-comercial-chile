@@ -11,6 +11,7 @@ const path = require('path');
 const SPREADSHEET_ID = process.env.GOOGLE_SHEET_ID || '1N5GcR1C6sbYsK94FB8h1TTUBI45QSUn8bJ7qTQx5ZDE';
 const SHEET_GID = process.env.GOOGLE_SHEET_GID || '1071449918';
 const SHEET_NAME = process.env.GOOGLE_SHEET_TAB || 'Contactos Sofi y Majo';
+const DEFAULT_PUBLISHED_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSJMU209dS3M6Bcc44CGVJaZhn_ZlM84_Z69AoW9PxEu26ghhrGcE8gfphQ_uI7ACgtJ6M6ps8q8QKy/pub?gid=1071449918&single=true&output=csv';
 
 function base64url(input) {
   return Buffer.from(input)
@@ -224,6 +225,7 @@ module.exports = async (req, res) => {
   // Modo 2: URL CSV publicada o exportación directa de Google Sheets
   const csvUrls = [
     process.env.GOOGLE_SHEET_CSV_URL,
+    DEFAULT_PUBLISHED_CSV_URL,
     `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/gviz/tq?tqx=out:csv&gid=${SHEET_GID}`,
     `https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID}/export?format=csv&gid=${SHEET_GID}`
   ].filter(Boolean);
