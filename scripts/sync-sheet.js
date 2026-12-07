@@ -6,11 +6,6 @@ const path = require('path');
 const sheetsHandler = require('../api/sheets');
 
 async function run() {
-  if (!process.env.GOOGLE_SERVICE_ACCOUNT_JSON && !process.env.GOOGLE_SHEET_CSV_URL) {
-    console.log('Sin variables externas configuradas en GitHub Secrets; manteniendo snapshot actual.');
-    return;
-  }
-
   let capturedStatus = 200;
   let capturedPayload = null;
 

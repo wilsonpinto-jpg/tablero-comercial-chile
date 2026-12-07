@@ -11,6 +11,7 @@ const path = require('path');
 const SPREADSHEET_ID = process.env.GOOGLE_SHEET_ID || '1N5GcR1C6sbYsK94FB8h1TTUBI45QSUn8bJ7qTQx5ZDE';
 const SHEET_GID = process.env.GOOGLE_SHEET_GID || '1071449918';
 const SHEET_NAME = process.env.GOOGLE_SHEET_TAB || 'Contactos Sofi y Majo';
+const DEFAULT_APPS_SCRIPT_URL = process.env.GOOGLE_APPS_SCRIPT_URL || 'https://script.google.com/macros/s/AKfycbydp5OoZBTC8TIczZEIbjumWfVspWyWyWx2fB3AwZbk7tH6pBN5R65nI4YZGV_6q9joTg/exec';
 const DEFAULT_PUBLISHED_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSJMU209dS3M6Bcc44CGVJaZhn_ZlM84_Z69AoW9PxEu26ghhrGcE8gfphQ_uI7ACgtJ6M6ps8q8QKy/pub?gid=1071449918&single=true&output=csv';
 
 function base64url(input) {
@@ -195,7 +196,28 @@ function mapRawMatrixToRecords(matrix) {
 
 module.exports = async (req, res) => {
   res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Cache-Control', 's-maxage=45, stale-while-revalidate=120');
+  res.setHeader('Cache-Control', 's-maxage=15, stale-while-revalidate=45');
+
+  // Modo 0 (Primario): Google Apps Script Web App en tiempo real directo a la hoja privada
+  if (DEFAULT_APPS_SCRIPT_URL) {
+    try {
+      const gasResp = await fetch(DEFAULT_APPS_SCRIPT_URL, { redirect: 'follow' });
+      if (gasResp.ok) {
+        const gasData = await gasResp.json();
+        if (gasData && Array.isArray(gasData.values) && gasData.values.length > 1) {
+          const records = mapRawMatrixToRecords(gasData.values);
+          return res.status(200).json({
+            mode: 'live_google_sheet',
+            syncedAt: new Date().toISOString(),
+            total: records.length,
+            records
+          });
+        }
+      }
+    } catch (err) {
+      console.error('Apps Script sync warning:', err.message);
+    }
+  }
 
   // Modo 1: Google Service Account JSON (Tiempo real privado directo a Google Sheets API)
   if (process.env.GOOGLE_SERVICE_ACCOUNT_JSON) {
