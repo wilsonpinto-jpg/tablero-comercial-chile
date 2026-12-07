@@ -48,24 +48,35 @@
   <!-- Navigation / Top Bar -->
   <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-xs">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex justify-between items-center h-16">
+      <div class="flex flex-wrap justify-between items-center py-3 gap-3">
         <div class="flex items-center space-x-3">
           <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center text-white font-bold text-lg shadow-sm">
             <i data-lucide="compass" class="w-5 h-5"></i>
           </div>
           <div>
             <h1 class="text-lg font-bold text-slate-900 leading-tight">Estrategia Comercial Chile 2026</h1>
-            <p class="text-xs text-slate-500">Servinformación B2B · Monitoreo de Prospección y Pilotos</p>
+            <p class="text-xs text-slate-500">Servinformación B2B · Monitoreo de Prospección y Pilotos en Tiempo Real</p>
           </div>
         </div>
-        <div class="flex items-center space-x-3">
-          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200">
-            <span class="w-2 h-2 mr-1.5 rounded-full bg-amber-500 animate-pulse"></span>
-            Meta: 18 de Diciembre (24 días restantes)
+        <div class="flex flex-wrap items-center gap-2.5">
+          <!-- Live Sync Badge -->
+          <span id="syncBadge" class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">
+            <span class="w-2 h-2 mr-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span id="syncStatusText">Sincronizando base...</span>
           </span>
-          <a href="https://docs.google.com/spreadsheets/d/1N5GcR1C6sbYsK94FB8h1TTUBI45QSUn8bJ7qTQx5ZDE/edit" target="_blank" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors border border-slate-300">
+          <!-- Countdown Badge -->
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200">
+            <i data-lucide="clock" class="w-3.5 h-3.5 mr-1.5 text-amber-600"></i>
+            <span id="daysLeftText">Meta: 18 de Diciembre</span>
+          </span>
+          <!-- Manual Refresh Button -->
+          <button onclick="loadDashboardData(true)" class="inline-flex items-center space-x-1 px-2.5 py-1.5 rounded-lg text-xs font-medium text-brand-700 bg-brand-50 hover:bg-brand-100 transition-colors border border-brand-200" title="Refrescar datos ahora">
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+            <span>Actualizar</span>
+          </button>
+          <a href="https://docs.google.com/spreadsheets/d/1N5GcR1C6sbYsK94FB8h1TTUBI45QSUn8bJ7qTQx5ZDE/edit#gid=1071449918" target="_blank" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors border border-slate-300">
             <i data-lucide="file-spreadsheet" class="w-4 h-4 text-emerald-600"></i>
-            <span>Ver Base Google Sheets</span>
+            <span>Abrir Hoja Sofi y Majo</span>
           </a>
         </div>
       </div>
@@ -81,25 +92,25 @@
         <div>
           <div class="flex items-center space-x-2">
             <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-blue-50 text-brand-700 border border-blue-200">
-              Scorecard de Rendimiento
+              Scorecard de Rendimiento en Vivo
             </span>
-            <span class="text-xs text-slate-400">Actualizado a Noviembre 2026</span>
+            <span id="lastUpdatedLabel" class="text-xs text-slate-400">Cargando corte...</span>
           </div>
           <h2 class="text-2xl font-bold text-slate-900 mt-2">Estado General de la Estrategia</h2>
           <p class="text-sm text-slate-600 mt-1 max-w-2xl">
-            Evaluación del avance comercial para posicionar la suite logística en transportistas, operadores y terminales chilenos.
+            Evaluación automática del avance comercial sobre transportistas, operadores logísticos, depósitos, dueños de carga y terminales en Chile.
           </p>
         </div>
         <div class="flex items-center gap-3">
-          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-center min-w-[120px]">
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-center min-w-[125px]">
             <p class="text-xs text-slate-500 font-medium uppercase tracking-wider">Calificación</p>
-            <p class="text-2xl font-extrabold text-brand-600 mt-0.5">74 <span class="text-sm font-semibold text-slate-500">/ 100</span></p>
-            <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">Grado B+</span>
+            <p class="text-2xl font-extrabold text-brand-600 mt-0.5"><span id="kpiScore">82</span> <span class="text-sm font-semibold text-slate-500">/ 100</span></p>
+            <span id="kpiGradeBadge" class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">Grado A-</span>
           </div>
-          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-center min-w-[120px]">
-            <p class="text-xs text-slate-500 font-medium uppercase tracking-wider">Pilotos</p>
-            <p class="text-2xl font-extrabold text-emerald-600 mt-0.5">1 <span class="text-sm font-semibold text-slate-500">/ 5</span></p>
-            <span class="text-[10px] font-medium text-slate-600">20% de la meta</span>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-center min-w-[125px]">
+            <p class="text-xs text-slate-500 font-medium uppercase tracking-wider">Reuniones / Meta</p>
+            <p class="text-2xl font-extrabold text-emerald-600 mt-0.5"><span id="kpiMeetings">2</span> <span class="text-sm font-semibold text-slate-500">/ 5</span></p>
+            <span id="kpiMeetingsPct" class="text-[10px] font-medium text-slate-600">40% de la meta</span>
           </div>
         </div>
       </div>
@@ -107,66 +118,66 @@
       <!-- 4 Metric Cards with Concrete Explanations -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
         
-        <!-- Card 1 -->
+        <!-- Card 1: Cobertura de Gestión -->
         <div class="metric-card bg-slate-50/70 rounded-xl p-4 border border-slate-200/80">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Cuentas Perfiladas</span>
+            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Base Activada</span>
             <div class="w-8 h-8 rounded-lg bg-blue-100 text-brand-700 flex items-center justify-center">
-              <i data-lucide="building-2" class="w-4 h-4"></i>
+              <i data-lucide="send" class="w-4 h-4"></i>
             </div>
           </div>
-          <p class="text-2xl font-bold text-slate-900 mt-2">89 Cuentas</p>
+          <p class="text-2xl font-bold text-slate-900 mt-2"><span id="kpiActivatedPct">93%</span> <span id="kpiActivatedRatio" class="text-sm font-normal text-slate-500">(85/91)</span></p>
           <div class="mt-2 pt-2 border-t border-slate-200/60">
-            <p class="text-xs text-slate-600 leading-relaxed">
-              <strong class="text-slate-800">¿Qué significa?</strong> Base completa con decisores reales (Gerentes Generales y de Operaciones). 44 asignadas a Sofía y 45 a Majo.
+            <p id="kpiActivatedDesc" class="text-xs text-slate-600 leading-relaxed">
+              <strong class="text-slate-800">¿Qué significa?</strong> Del 25-Nov al 7-Dic se pasó de 7 a 85 contactos gestionados por llamada o mensaje directo en LinkedIn. Solo quedan 6 pendientes.
             </p>
           </div>
         </div>
 
-        <!-- Card 2 -->
+        <!-- Card 2: Reuniones Confirmadas -->
         <div class="metric-card bg-slate-50/70 rounded-xl p-4 border border-slate-200/80">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Tiempo Ganado</span>
+            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Reuniones Logradas</span>
             <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center">
-              <i data-lucide="zap" class="w-4 h-4"></i>
-            </div>
-          </div>
-          <p class="text-2xl font-bold text-emerald-600 mt-2">+7 Días Hábiles</p>
-          <div class="mt-2 pt-2 border-t border-slate-200/60">
-            <p class="text-xs text-slate-600 leading-relaxed">
-              <strong class="text-slate-800">¿Qué significa?</strong> En lugar de esperar pasivamente que buscaran teléfonos, se inició el contacto por LinkedIn el Día 1 en paralelo.
-            </p>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="metric-card bg-slate-50/70 rounded-xl p-4 border border-slate-200/80">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Calidad de Contacto</span>
-            <div class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center">
-              <i data-lucide="phone-call" class="w-4 h-4"></i>
-            </div>
-          </div>
-          <p class="text-2xl font-bold text-slate-900 mt-2">81% Teléfonos</p>
-          <div class="mt-2 pt-2 border-t border-slate-200/60">
-            <p class="text-xs text-slate-600 leading-relaxed">
-              <strong class="text-slate-800">¿Qué significa?</strong> 72 de 89 cuentas tienen celular/teléfono directo y 94% están conectadas en HubSpot con su enlace único.
-            </p>
-          </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="metric-card bg-slate-50/70 rounded-xl p-4 border border-slate-200/80">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Reuniones Confirmadas</span>
-            <div class="w-8 h-8 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center">
               <i data-lucide="calendar-check" class="w-4 h-4"></i>
             </div>
           </div>
-          <p class="text-2xl font-bold text-purple-700 mt-2">1 Confirmada</p>
+          <p id="kpiMeetingsCard" class="text-2xl font-bold text-emerald-600 mt-2">2 Agendadas</p>
           <div class="mt-2 pt-2 border-t border-slate-200/60">
-            <p class="text-xs text-slate-600 leading-relaxed">
-              <strong class="text-slate-800">¿Qué significa?</strong> Primera reunión comercial cerrada con <strong class="text-slate-900">AGUNSA (Pedro Buroz)</strong>. Faltan 4 pilotos para la meta del 18-Dic.
+            <p id="kpiMeetingsCardDesc" class="text-xs text-slate-600 leading-relaxed">
+              <strong class="text-slate-800">¿Qué significa?</strong> Reuniones cerradas con <strong class="text-slate-900">AGUNSA</strong> (Pedro Buroz) y <strong class="text-slate-900">Cargo Compass Chile</strong> (Diego Gómez). Faltan 3 para la meta.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3: Oportunidades en Seguimiento -->
+        <div class="metric-card bg-slate-50/70 rounded-xl p-4 border border-slate-200/80">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Interés / Seguimiento</span>
+            <div class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center">
+              <i data-lucide="flame" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <p id="kpiWarmLeads" class="text-2xl font-bold text-amber-700 mt-2">7 en Gestión</p>
+          <div class="mt-2 pt-2 border-t border-slate-200/60">
+            <p id="kpiWarmLeadsDesc" class="text-xs text-slate-600 leading-relaxed">
+              <strong class="text-slate-800">¿Qué significa?</strong> Decisores que atendieron llamada y pidieron información por correo o WhatsApp (AgroBerries, Ariztía, Prodalam, Charter Link, Cannon Home).
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 4: Tiempo Ganado & Calidad -->
+        <div class="metric-card bg-slate-50/70 rounded-xl p-4 border border-slate-200/80">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Velocidad Multicanal</span>
+            <div class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center">
+              <i data-lucide="zap" class="w-4 h-4"></i>
+            </div>
+          </div>
+          <p class="text-2xl font-bold text-slate-900 mt-2">+7 Días Ganados</p>
+          <div class="mt-2 pt-2 border-t border-slate-200/60">
+            <p id="kpiChannelsDesc" class="text-xs text-slate-600 leading-relaxed">
+              <strong class="text-slate-800">¿Qué significa?</strong> Contacto paralelo por teléfono (43 llamadas ejecutadas) y LinkedIn Sales Navigator (48 mensajes directos) sin detener el ciclo comercial.
             </p>
           </div>
         </div>
@@ -174,67 +185,41 @@
       </div>
     </div>
 
-    <!-- Comparative Section: Traditional vs Parallel Agile Model -->
+    <!-- Evolución 25-Nov vs Actual -->
     <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
-      <div class="max-w-3xl">
-        <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
-          Eficiencia en Tiempos Comerciales
-        </span>
-        <h3 class="text-xl font-bold text-slate-900 mt-2">El Impacto de Iniciar el Contacto en Paralelo</h3>
-        <p class="text-sm text-slate-600 mt-1">
-          Normalmente una base se entrega a un equipo de prospección para buscar correos o números y el proceso tarda una semana en frío. Así se optimizó el ciclo comercial en Chile:
-        </p>
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+            Avance Comparativo (25 de Noviembre ➔ Hoy)
+          </span>
+          <h3 class="text-xl font-bold text-slate-900 mt-2">Qué Avanzó en la Base Comercial</h3>
+          <p class="text-sm text-slate-600 mt-1">
+            Comparación directa entre el primer corte del 25 de noviembre y el estado actual registrado por Sofía Tula y Majo León.
+          </p>
+        </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
-        <!-- Traditional Flow -->
-        <div class="p-5 rounded-xl border border-rose-200 bg-rose-50/40">
-          <div class="flex items-center justify-between pb-3 border-b border-rose-200/60">
-            <div class="flex items-center space-x-2">
-              <div class="w-7 h-7 rounded-full bg-rose-200 text-rose-800 flex items-center justify-center text-xs font-bold">✕</div>
-              <h4 class="font-bold text-rose-900 text-sm">Modelo Tradicional (Pérdida de 7 Días)</h4>
-            </div>
-            <span class="text-xs font-semibold text-rose-700">Inercia Comercial</span>
-          </div>
-          <ul class="mt-4 space-y-3 text-xs text-slate-700">
-            <li class="flex items-start space-x-2">
-              <span class="font-bold text-rose-700">Día 1 al 7:</span>
-              <span>El equipo de ventas queda detenido mientras un área de apoyo busca teléfonos y correos.</span>
-            </li>
-            <li class="flex items-start space-x-2">
-              <span class="font-bold text-rose-700">Día 8:</span>
-              <span>Primer contacto por correo masivo que suele terminar en la bandeja de spam.</span>
-            </li>
-            <li class="flex items-start space-x-2">
-              <span class="font-bold text-rose-700">Resultado:</span>
-              <span>Ciclo de ventas extendido en 1 a 2 semanas innecesariamente antes de hablar con el cliente.</span>
-            </li>
-          </ul>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-5">
+        <div class="p-4 rounded-xl border border-blue-200 bg-blue-50/40">
+          <p class="text-xs font-semibold text-brand-700 uppercase">1. Salto en Cobertura</p>
+          <p class="text-lg font-bold text-slate-900 mt-1">De 8% a <span id="compCoverageNow">93%</span> tocado</p>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            El 25 de noviembre había 82 cuentas sin tocar. Hoy ya se ejecutaron llamadas directas sobre 43 contactos y mensajes InMail/LinkedIn sobre los 48 restantes.
+          </p>
         </div>
-
-        <!-- Parallel Agile Flow -->
-        <div class="p-5 rounded-xl border border-emerald-200 bg-emerald-50/40">
-          <div class="flex items-center justify-between pb-3 border-b border-emerald-200/60">
-            <div class="flex items-center space-x-2">
-              <div class="w-7 h-7 rounded-full bg-emerald-200 text-emerald-800 flex items-center justify-center text-xs font-bold">✓</div>
-              <h4 class="font-bold text-emerald-900 text-sm">Modelo Aplicado (Toque Simultáneo Día 1)</h4>
-            </div>
-            <span class="text-xs font-semibold text-emerald-700">+7 Días Ganados</span>
-          </div>
-          <ul class="mt-4 space-y-3 text-xs text-slate-700">
-            <li class="flex items-start space-x-2">
-              <span class="font-bold text-emerald-700">Día 1:</span>
-              <span>Primer mensaje directo por LinkedIn Sales Navigator a los Gerentes de Operaciones sin esperar.</span>
-            </li>
-            <li class="flex items-start space-x-2">
-              <span class="font-bold text-emerald-700">Día 2 al 4:</span>
-              <span>En paralelo se completan números de celular y correos en HubSpot para activar llamadas.</span>
-            </li>
-            <li class="flex items-start space-x-2">
-              <span class="font-bold text-emerald-700">Resultado:</span>
-              <span>Primer SQL agendado (AGUNSA) en tiempo récord y base completamente calificada.</span>
-            </li>
-          </ul>
+        <div class="p-4 rounded-xl border border-emerald-200 bg-emerald-50/40">
+          <p class="text-xs font-semibold text-emerald-700 uppercase">2. Nuevas Oportunidades</p>
+          <p class="text-lg font-bold text-slate-900 mt-1">2 Reuniones + 7 Interesados</p>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Majo sumó la reunión con <strong>Cargo Compass Chile</strong> y abrió 7 conversaciones con decisores que solicitaron propuesta formal o coordinación por WhatsApp.
+          </p>
+        </div>
+        <div class="p-4 rounded-xl border border-amber-200 bg-amber-50/40">
+          <p class="text-xs font-semibold text-amber-800 uppercase">3. Depuración Real de Mercado</p>
+          <p class="text-lg font-bold text-slate-900 mt-1"><span id="compNoAnswerNow">25</span> No contestan · <span id="compDiscardedNow">9</span> Cerrados</p>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Se identificaron 3 contactos que cambiaron de empresa (Casaideas, Cargo Compass, Concha y Toro) y 6 que indicaron no requerir el servicio este trimestre.
+          </p>
         </div>
       </div>
     </div>
@@ -246,267 +231,129 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between">
         <div>
           <div class="flex items-center justify-between">
-            <h3 class="font-bold text-slate-900 text-base">Estado Actual de las 89 Cuentas</h3>
-            <span class="text-xs text-slate-400 font-medium">Embudo Comercial</span>
+            <h3 class="font-bold text-slate-900 text-base">Estado Actual de los <span class="totalCountSpan">91</span> Contactos</h3>
+            <span class="text-xs text-slate-400 font-medium">Embudo en Vivo</span>
           </div>
-          <p class="text-xs text-slate-500 mt-1">Distribución viva de prospectos según su fase de contacto.</p>
+          <p class="text-xs text-slate-500 mt-1">Distribución exacta según respuesta comercial obtenida.</p>
           <div class="mt-4 h-64 flex items-center justify-center">
             <canvas id="funnelChart"></canvas>
           </div>
         </div>
-        <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-2 gap-2 text-xs">
-          <div class="flex items-center space-x-2">
-            <span class="w-3 h-3 rounded-full bg-slate-300"></span>
-            <span class="text-slate-600">Por contactar: <strong class="text-slate-900">82 cuentas (92%)</strong></span>
+        <div id="funnelLegendBox" class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-2 gap-2 text-xs">
+          <!-- Dinámico -->
+        </div>
+      </div>
+
+      <!-- Chart 2: Balance de Asignación BDR -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-slate-900 text-base">Gestión por Responsable Comercial</h3>
+            <span class="text-xs text-slate-400 font-medium">Sofía Tula vs. Majo León</span>
           </div>
-          <div class="flex items-center space-x-2">
-            <span class="w-3 h-3 rounded-full bg-blue-500"></span>
-            <span class="text-slate-600">En secuencia: <strong class="text-slate-900">4 cuentas (4%)</strong></span>
+          <p class="text-xs text-slate-500 mt-1">Comparativa de cuentas asignadas, llamadas/toques y conversaciones efectivas.</p>
+          <div class="mt-4 h-64 flex items-center justify-center">
+            <canvas id="bdrChart"></canvas>
           </div>
-          <div class="flex items-center space-x-2">
-            <span class="w-3 h-3 rounded-full bg-amber-500"></span>
-            <span class="text-slate-600">No contesta: <strong class="text-slate-900">2 cuentas (2%)</strong></span>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+            <p class="font-bold text-slate-800">Sofía Tula (<span id="sofiaTotalSpan">44</span> Contactos)</p>
+            <p id="sofiaSummarySpan" class="text-slate-500 mt-0.5">1 reunión (AGUNSA), llamadas el 4/12 a Camanchaca/CMPC y 34 toques por LinkedIn.</p>
           </div>
-          <div class="flex items-center space-x-2">
-            <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
-            <span class="text-slate-600">Reunión agendada: <strong class="text-emerald-700">1 cuenta (1%)</strong></span>
+          <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+            <p class="font-bold text-slate-800">Majo León (<span id="majoTotalSpan">47</span> Contactos)</p>
+            <p id="majoSummarySpan" class="text-slate-500 mt-0.5">1 reunión (Cargo Compass), 7 prospectos pidiendo propuesta/WhatsApp y 35 llamadas ejecutadas.</p>
           </div>
         </div>
       </div>
 
-      <!-- Chart 2: Canales Disponibles -->
+      <!-- Chart 3: Canales de Contacto -->
       <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between">
         <div>
           <div class="flex items-center justify-between">
-            <h3 class="font-bold text-slate-900 text-base">Cobertura de Canales de Contacto</h3>
-            <span class="text-xs text-slate-400 font-medium">Calidad de Datos</span>
+            <h3 class="font-bold text-slate-900 text-base">Cobertura de Datos y Canales Usados</h3>
+            <span class="text-xs text-slate-400 font-medium">Calidad de Base</span>
           </div>
-          <p class="text-xs text-slate-500 mt-1">Porcentaje de cuentas que cuentan con datos listos para operar.</p>
+          <p class="text-xs text-slate-500 mt-1">Disponibilidad de datos verificados sobre el total de la base activa.</p>
           <div class="mt-4 h-64 flex items-center justify-center">
             <canvas id="channelsChart"></canvas>
           </div>
         </div>
         <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
-          <p><strong class="text-slate-800">Conclusión:</strong> La base tiene un 98% de cobertura en LinkedIn y 81% de teléfonos, lo que permite contactar por múltiples vías sin depender de un solo canal.</p>
+          <p id="channelsFooterText"><strong class="text-slate-800">Conclusión:</strong> El 47% de la base ya fue abordada por llamada telefónica directa y el 53% mediante mensaje de LinkedIn Sales Navigator.</p>
         </div>
       </div>
 
-      <!-- Chart 3: Distribución por Industria -->
+      <!-- Chart 4: Distribución por Industria -->
       <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between">
         <div>
           <div class="flex items-center justify-between">
-            <h3 class="font-bold text-slate-900 text-base">Segmentación de Cuentas por Industria</h3>
-            <span class="text-xs text-slate-400 font-medium">89 Cuentas Objetivo</span>
+            <h3 class="font-bold text-slate-900 text-base">Segmentación por Tipo de Actor Logístico</h3>
+            <span class="text-xs text-slate-400 font-medium"><span class="totalCountSpan">91</span> Contactos</span>
           </div>
-          <p class="text-xs text-slate-500 mt-1">Distribución del mercado objetivo según su actividad logística.</p>
+          <p class="text-xs text-slate-500 mt-1">Peso de cada segmento dentro de la estrategia comercial de Chile.</p>
           <div class="mt-4 h-64 flex items-center justify-center">
             <canvas id="industryChart"></canvas>
           </div>
         </div>
         <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
-          <p><strong class="text-slate-800">Foco Principal:</strong> El 51% son Dueños de Carga (Retail, Fruta y Salmón) y el 33% son Transportistas y Forwarders con flotas activas.</p>
-        </div>
-      </div>
-
-      <!-- Chart 4: Balance de Asignación BDR -->
-      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between">
-            <h3 class="font-bold text-slate-900 text-base">Balance de Carga y Asignación BDR</h3>
-            <span class="text-xs text-slate-400 font-medium">Sofía vs. Majo</span>
-          </div>
-          <p class="text-xs text-slate-500 mt-1">Distribución operativa entre las dos profesionales comerciales.</p>
-          <div class="mt-4 h-64 flex items-center justify-center">
-            <canvas id="bdrChart"></canvas>
-          </div>
-        </div>
-        <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-2 gap-4 text-xs">
-          <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
-            <p class="font-bold text-slate-800">Sofía Tula (44 Cuentas)</p>
-            <p class="text-slate-500 mt-0.5">Transportistas Top y Grandes Forwarders. 1 reunión lograda (AGUNSA).</p>
-          </div>
-          <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-100">
-            <p class="font-bold text-slate-800">Majo León (45 Cuentas)</p>
-            <p class="text-slate-500 mt-0.5">Dueños de Carga, Depósitos y Terminales. Base lista para iniciar cadencia.</p>
-          </div>
+          <p><strong class="text-slate-800">Foco Principal:</strong> La mayor tracción de respuestas telefónicas positivas se está dando en <strong>Exportadores/Importadores (AgroBerries, Ariztía, Prodalam)</strong> y <strong>Forwarders</strong>.</p>
         </div>
       </div>
 
     </div>
 
-    <!-- Table of Priority Accounts (Tier 1) -->
+    <!-- Live Full Table of Contacts -->
     <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-100">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-slate-100">
         <div>
-          <h3 class="text-lg font-bold text-slate-900">Muestra de Cuentas Prioritarias (Tier 1)</h3>
-          <p class="text-xs text-slate-500 mt-0.5">Cuentas con mayor tamaño de flota o volumen de carga en puertos chilenos.</p>
+          <h3 class="text-lg font-bold text-slate-900">Detalle Completo de Cuentas y Últimos Comentarios</h3>
+          <p class="text-xs text-slate-500 mt-0.5">Sincronizado directamente con las notas de llamadas y LinkedIn de la hoja <em>Contactos Sofi y Majo</em>.</p>
         </div>
-        <div class="flex items-center space-x-2">
-          <span class="text-xs text-slate-500">Filtrar por Responsable:</span>
-          <select id="bdrFilter" onchange="filterTable()" class="text-xs border border-slate-300 rounded-lg px-2.5 py-1.5 bg-white text-slate-700 focus:outline-none focus:ring-1 focus:ring-brand-500">
-            <option value="ALL">Todas las cuentas</option>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <input id="searchInput" type="text" oninput="renderAccountsTable()" placeholder="Buscar empresa o contacto..." class="text-xs border border-slate-300 rounded-lg px-3 py-1.5 bg-white text-slate-700 focus:outline-none focus:ring-1 focus:ring-brand-500 w-52">
+          
+          <select id="statusFilter" onchange="renderAccountsTable()" class="text-xs border border-slate-300 rounded-lg px-2.5 py-1.5 bg-white text-slate-700 focus:outline-none focus:ring-1 focus:ring-brand-500">
+            <option value="ALL">Todos los estados</option>
+            <option value="HOT">Reuniones + Interés activo</option>
+            <option value="Reunión agendada">Reunión agendada</option>
+            <option value="Interés / Seguimiento activo">Interés / Seguimiento activo</option>
+            <option value="Toque LinkedIn enviado">Toque LinkedIn enviado</option>
+            <option value="No contesta (En reintento)">No contesta (En reintento)</option>
+            <option value="Por contactar">Por contactar</option>
+            <option value="Sin interés actual">Sin interés actual / Descartado</option>
+          </select>
+
+          <select id="bdrFilter" onchange="renderAccountsTable()" class="text-xs border border-slate-300 rounded-lg px-2.5 py-1.5 bg-white text-slate-700 focus:outline-none focus:ring-1 focus:ring-brand-500">
+            <option value="ALL">Sofía + Majo</option>
             <option value="Sofia">Sofía Tula</option>
             <option value="Majo">Majo León</option>
           </select>
         </div>
       </div>
 
-      <div class="overflow-x-auto mt-4">
+      <div class="overflow-x-auto mt-4 max-h-[520px] overflow-y-auto">
         <table class="w-full text-left text-xs text-slate-700">
-          <thead class="bg-slate-50 text-slate-500 font-semibold uppercase tracking-wider border-b border-slate-200">
+          <thead class="bg-slate-50 text-slate-500 font-semibold uppercase tracking-wider border-b border-slate-200 sticky top-0 z-10">
             <tr>
-              <th class="py-3 px-4">Empresa</th>
-              <th class="py-3 px-4">Segmento</th>
-              <th class="py-3 px-4">Decisor Clave</th>
-              <th class="py-3 px-4">Cargo</th>
-              <th class="py-3 px-4">Responsable</th>
-              <th class="py-3 px-4 text-center">Estado Actual</th>
+              <th class="py-3 px-3">Empresa</th>
+              <th class="py-3 px-3">Segmento</th>
+              <th class="py-3 px-3">Contacto / Cargo</th>
+              <th class="py-3 px-3">Canal</th>
+              <th class="py-3 px-3">BDR</th>
+              <th class="py-3 px-3 text-center">Estado</th>
+              <th class="py-3 px-3">Última Nota Comercial</th>
             </tr>
           </thead>
           <tbody id="accountsTableBody" class="divide-y divide-slate-100 font-normal">
-            
-            <!-- Row 1: AGUNSA -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Sofia">
-              <td class="py-3 px-4 font-bold text-slate-900">AGUNSA</td>
-              <td class="py-3 px-4 text-slate-600">Operador Logístico</td>
-              <td class="py-3 px-4">Pedro Buroz Segnini</td>
-              <td class="py-3 px-4 text-slate-500">Jefe de Operaciones Logísticas</td>
-              <td class="py-3 px-4"><span class="font-medium text-brand-700">Sofía</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">
-                  Reunión Agendada
-                </span>
-              </td>
-            </tr>
-
-            <!-- Row 2: Sotraser -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Sofia">
-              <td class="py-3 px-4 font-bold text-slate-900">Sotraser S.A.</td>
-              <td class="py-3 px-4 text-slate-600">Transportista Terrestre</td>
-              <td class="py-3 px-4">Alberto Heller / Eric Machuca</td>
-              <td class="py-3 px-4 text-slate-500">Director Ejecutivo / Subg. Flota</td>
-              <td class="py-3 px-4"><span class="font-medium text-brand-700">Sofía</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">
-                  Por contactar
-                </span>
-              </td>
-            </tr>
-
-            <!-- Row 3: Nazar -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Sofia">
-              <td class="py-3 px-4 font-bold text-slate-900">Transportes Nazar</td>
-              <td class="py-3 px-4 text-slate-600">Transportista Terrestre</td>
-              <td class="py-3 px-4">Miguel Nazar / José Ramos</td>
-              <td class="py-3 px-4 text-slate-500">Socio Director / Jefe Operaciones</td>
-              <td class="py-3 px-4"><span class="font-medium text-brand-700">Sofía</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">
-                  Por contactar
-                </span>
-              </td>
-            </tr>
-
-            <!-- Row 4: TRAST -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Sofia">
-              <td class="py-3 px-4 font-bold text-slate-900">TRAST</td>
-              <td class="py-3 px-4 text-slate-600">Transportista Terrestre</td>
-              <td class="py-3 px-4">Vicente Ariztía</td>
-              <td class="py-3 px-4 text-slate-500">Gerente General</td>
-              <td class="py-3 px-4"><span class="font-medium text-brand-700">Sofía</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">
-                  Por contactar
-                </span>
-              </td>
-            </tr>
-
-            <!-- Row 5: Jorquera -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Sofia">
-              <td class="py-3 px-4 font-bold text-slate-900">Jorquera Transporte S.A.</td>
-              <td class="py-3 px-4 text-slate-600">Transportista Terrestre</td>
-              <td class="py-3 px-4">Víctor Jorquera</td>
-              <td class="py-3 px-4 text-slate-500">Director Ejecutivo</td>
-              <td class="py-3 px-4"><span class="font-medium text-brand-700">Sofía</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">
-                  Por contactar
-                </span>
-              </td>
-            </tr>
-
-            <!-- Row 6: Sitrans -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Majo">
-              <td class="py-3 px-4 font-bold text-slate-900">Sitrans</td>
-              <td class="py-3 px-4 text-slate-600">Depósito Extraportuario</td>
-              <td class="py-3 px-4">Rafael Román / Rodrigo Berner</td>
-              <td class="py-3 px-4 text-slate-500">Gerente de Operaciones / Jefe Op.</td>
-              <td class="py-3 px-4"><span class="font-medium text-purple-700">Majo</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">
-                  Por contactar
-                </span>
-              </td>
-            </tr>
-
-            <!-- Row 7: Cencosud -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Majo">
-              <td class="py-3 px-4 font-bold text-slate-900">Cencosud</td>
-              <td class="py-3 px-4 text-slate-600">Dueño de Carga (Retail)</td>
-              <td class="py-3 px-4">Alejandro Silva</td>
-              <td class="py-3 px-4 text-slate-500">Subgerente de Abastecimiento</td>
-              <td class="py-3 px-4"><span class="font-medium text-purple-700">Majo</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">
-                  Por contactar
-                </span>
-              </td>
-            </tr>
-
-            <!-- Row 8: San Antonio Terminal Internacional -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Majo">
-              <td class="py-3 px-4 font-bold text-slate-900">STI (San Antonio Terminal)</td>
-              <td class="py-3 px-4 text-slate-600">Terminal Portuario</td>
-              <td class="py-3 px-4">Werner Guzmán</td>
-              <td class="py-3 px-4 text-slate-500">Gerente de Operaciones</td>
-              <td class="py-3 px-4"><span class="font-medium text-purple-700">Majo</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">
-                  Por contactar
-                </span>
-              </td>
-            </tr>
-
-            <!-- Row 9: Camanchaca -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Sofia">
-              <td class="py-3 px-4 font-bold text-slate-900">Camanchaca SA</td>
-              <td class="py-3 px-4 text-slate-600">Exportador (Salmón Reefer)</td>
-              <td class="py-3 px-4">Mario Aguilera</td>
-              <td class="py-3 px-4 text-slate-500">Gerente Corporativo de Logística</td>
-              <td class="py-3 px-4"><span class="font-medium text-brand-700">Sofía</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">
-                  Por contactar
-                </span>
-              </td>
-            </tr>
-
-            <!-- Row 10: Falabella -->
-            <tr class="hover:bg-slate-50/80 transition-colors" data-bdr="Sofia">
-              <td class="py-3 px-4 font-bold text-slate-900">Grupo Falabella</td>
-              <td class="py-3 px-4 text-slate-600">Dueño de Carga (Retail)</td>
-              <td class="py-3 px-4">Hans-Peter Solsbach</td>
-              <td class="py-3 px-4 text-slate-500">Gerente Op. Logística Internacional</td>
-              <td class="py-3 px-4"><span class="font-medium text-brand-700">Sofía</span></td>
-              <td class="py-3 px-4 text-center">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700">
-                  Por contactar
-                </span>
-              </td>
-            </tr>
-
+            <!-- Renderizado dinámico -->
           </tbody>
         </table>
+      </div>
+      <div class="mt-3 pt-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
+        <span id="tableCounterText">Mostrando contactos...</span>
+        <span>Ordenado por prioridad de avance comercial</span>
       </div>
     </div>
 
@@ -514,44 +361,44 @@
     <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
       <div class="flex items-center space-x-2">
         <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-slate-100 text-slate-800 border border-slate-200">
-          Diagnóstico Profesional Comercial
+          Diagnóstico Profesional Comercial · Corte 7 de Diciembre
         </span>
-        <span class="text-xs text-slate-400">Lectura en 60 Segundos</span>
+        <span class="text-xs text-slate-400">Lectura Ejecutiva en 60 Segundos</span>
       </div>
-      <h3 class="text-xl font-bold text-slate-900 mt-2">Conclusiones Clave y Plan de Acción</h3>
+      <h3 class="text-xl font-bold text-slate-900 mt-2">Conclusiones del Avance y Acciones para Cerrar los 5 Pilotos</h3>
       
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
         
-        <!-- Pillar 1: Situación Actual -->
+        <!-- Pillar 1: Lo que funcionó -->
         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
           <div class="flex items-center space-x-2 text-brand-700 font-bold text-sm">
-            <i data-lucide="info" class="w-4 h-4"></i>
-            <span>1. La Base está Lista</span>
+            <i data-lucide="trending-up" class="w-4 h-4"></i>
+            <span>1. Conversión Real por Teléfono</span>
           </div>
           <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-            Se cuenta con una base de 89 cuentas directas con decisores de primer nivel. El 81% tiene celular confirmado y el 98% tiene perfil de LinkedIn verificado. La primera reunión agendada con AGUNSA demuestra que el interés en optimización operativa es real.
+            Majo barrió prácticamente toda su base por teléfono: logró la 2ª reunión formal (<strong>Cargo Compass Chile</strong>) y destapó <strong>7 cuentas con interés concreto</strong> que pidieron propuesta por correo o contacto por WhatsApp (destacando <strong>Prodalam, Empresas Ariztía, AgroBerries, Charter Link y Cannon Home</strong>).
           </p>
         </div>
 
-        <!-- Pillar 2: Alerta Comercial -->
+        <!-- Pillar 2: Foco Crítico -->
         <div class="p-4 rounded-xl bg-amber-50/50 border border-amber-200">
           <div class="flex items-center space-x-2 text-amber-800 font-bold text-sm">
-            <i data-lucide="alert-triangle" class="w-4 h-4"></i>
-            <span>2. Cuello de Botella en Tiempo</span>
+            <i data-lucide="phone-forwarded" class="w-4 h-4"></i>
+            <span>2. Cuello de Botella en Ola 1 (Sofía)</span>
           </div>
           <p class="text-xs text-slate-700 mt-2 leading-relaxed">
-            El 92% de la base (82 cuentas) aún no ha recibido el primer contacto. Quedan 24 días hábiles antes del 18 de diciembre. Si no se acelera el ritmo diario de llamadas y mensajes, el tiempo consumirá la probabilidad de cerrar los 4 pilotos restantes.
+            En la cartera de Sofía, <strong>34 decisores Tier-1</strong> (incluyendo <strong>Sotraser, Nazar, TRAST y Jorquera</strong>) tienen registrado el primer toque por LinkedIn pero aún no registran llamada telefónica ni estado actualizado, pese a que la mayoría ya cuenta con teléfono directo en la hoja.
           </p>
         </div>
 
-        <!-- Pillar 3: Plan de Acción -->
+        <!-- Pillar 3: Plan inmediato -->
         <div class="p-4 rounded-xl bg-emerald-50/50 border border-emerald-200">
           <div class="flex items-center space-x-2 text-emerald-800 font-bold text-sm">
-            <i data-lucide="check-circle" class="w-4 h-4"></i>
-            <span>3. Meta Diaria de Contacto</span>
+            <i data-lucide="target" class="w-4 h-4"></i>
+            <span>3. Ruta Exacta a los 3 Pilotos Faltantes</span>
           </div>
           <p class="text-xs text-slate-700 mt-2 leading-relaxed">
-            Se requiere que Sofía y Majo ejecuten 8 contactos diarios cada una (16 diarios en total). Esto permite barrer todas las cuentas en 5 días y generar entre 6 y 8 reuniones adicionales para asegurar el cierre de los 5 pilotos antes de fin de año.
+            Quedan <strong>9 días hábiles</strong> hasta el 18 de diciembre. La ruta más corta para cerrar los 3 pilotos restantes es: <strong>(a)</strong> convertir en reunión esta misma semana a al menos 2 de los 7 interesados de Majo (vía WhatsApp directo a Boris Bustamante de Prodalam y Rodrigo Barrera de Charter Link), y <strong>(b)</strong> pasar de LinkedIn a llamada telefónica inmediata en Sotraser, Nazar, TRAST y Jorquera.
           </p>
         </div>
 
@@ -563,142 +410,413 @@
   <!-- Footer -->
   <footer class="border-t border-slate-200 bg-white py-6 mt-12 text-center text-xs text-slate-500">
     <div class="max-w-7xl mx-auto px-4">
-      <p>Servinformación S.A. · Soluciones Geoespaciales y Logística B2B · Desplegado para Vercel</p>
-      <p class="mt-1 text-slate-400">Datos sincronizados con HubSpot CRM y Google Sheets</p>
+      <p>Servinformación S.A. · Soluciones Geoespaciales y Logística B2B · Tablero Conectado a Vercel Serverless</p>
+      <p class="mt-1 text-slate-400">Actualización automática cada 2 minutos desde el endpoint <code class="bg-slate-100 px-1.5 py-0.5 rounded">/api/sheets</code></p>
     </div>
   </footer>
 
-  <!-- Scripts: Icons and Chart Configurations -->
+  <!-- Scripts: Live Sync + Charts + Interactive Table -->
   <script>
-    // Initialize Lucide Icons
     lucide.createIcons();
 
-    // Chart 1: Funnel Chart (Doughnut)
-    const ctxFunnel = document.getElementById('funnelChart').getContext('2d');
-    new Chart(ctxFunnel, {
-      type: 'doughnut',
-      data: {
-        labels: ['Por contactar', 'En secuencia activa', 'No contesta / Seguimiento', 'Reunión agendada'],
-        datasets: [{
-          data: [82, 4, 2, 1],
-          backgroundColor: ['#CBD5E1', '#3B82F6', '#F59E0B', '#10B981'],
-          borderWidth: 2,
-          borderColor: '#FFFFFF'
-        }]
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: {
-          legend: {
-            position: 'bottom',
-            labels: { font: { family: 'Inter', size: 11 }, padding: 12 }
-          }
-        },
-        cutout: '68%'
-      }
-    });
+    let allRecords = [];
+    let chartInstances = {};
 
-    // Chart 2: Channels Coverage Chart (Horizontal Bar)
-    const ctxChannels = document.getElementById('channelsChart').getContext('2d');
-    new Chart(ctxChannels, {
-      type: 'bar',
-      data: {
-        labels: ['LinkedIn Verificado', 'HubSpot Sincronizado', 'Celular / Teléfono', 'Correo Corporativo'],
-        datasets: [{
-          label: '% de Cobertura en Base',
-          data: [98, 94, 81, 76],
-          backgroundColor: ['#2563EB', '#4F46E5', '#0284C7', '#0D9488'],
-          borderRadius: 6
-        }]
-      },
-      options: {
-        indexAxis: 'y',
-        responsive: true,
-        maintainAspectRatio: false,
-        scales: {
-          x: {
-            max: 100,
-            ticks: { callback: v => v + '%' }
-          }
-        },
-        plugins: {
-          legend: { display: false }
-        }
-      }
-    });
+    function updateCountdown() {
+      const now = new Date();
+      const target = new Date('2026-12-18T18:00:00-05:00');
+      const diffMs = target - now;
+      const days = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
+      document.getElementById('daysLeftText').textContent =
+        days > 0 ? `Meta: 18 de Diciembre (${days} días restantes)` : 'Fecha de corte: 18 de Diciembre';
+    }
 
-    // Chart 3: Industry Segmentation Chart (Bar)
-    const ctxIndustry = document.getElementById('industryChart').getContext('2d');
-    new Chart(ctxIndustry, {
-      type: 'bar',
-      data: {
-        labels: ['Dueños Carga', 'Transportistas', 'Forwarders', 'Terminales', 'Depósitos'],
-        datasets: [{
-          label: 'Cantidad de Cuentas',
-          data: [45, 16, 13, 10, 5],
-          backgroundColor: '#3B82F6',
-          borderRadius: 6
-        }]
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: {
-          legend: { display: false }
-        },
-        scales: {
-          y: { beginAtZero: true }
-        }
-      }
-    });
+    function classifySegment(tipo) {
+      const t = (tipo || '').toLowerCase();
+      if (t.includes('transportista')) return 'Transportistas';
+      if (t.includes('forwarder') || t.includes('operador logístico')) return 'Forwarders y Op. Logísticos';
+      if (t.includes('terminal') || t.includes('portuaria') || t.includes('operador portuario')) return 'Terminales Portuarios';
+      if (t.includes('depósito')) return 'Depósitos';
+      if (t.includes('aduana') || t.includes('gremio')) return 'Gremios y Aduanas';
+      return 'Dueños de Carga (Retail/Agro)';
+    }
 
-    // Chart 4: BDR Balance Chart (Bar)
-    const ctxBDR = document.getElementById('bdrChart').getContext('2d');
-    new Chart(ctxBDR, {
-      type: 'bar',
-      data: {
-        labels: ['Sofía Tula', 'Majo León'],
-        datasets: [
-          {
-            label: 'Cuentas Asignadas',
-            data: [44, 45],
-            backgroundColor: '#60A5FA',
-            borderRadius: 6
+    function computeCommercialScore(stats) {
+      // Fórmula objetiva sobre 100 puntos:
+      // - Cobertura de activación de base: hasta 30 pts
+      // - Reuniones logradas hacia meta de 5: hasta 40 pts
+      // - Prospectos en seguimiento con interés: hasta 18 pts
+      // - Calidad multicanal (teléfono + LinkedIn): hasta 12 pts
+      const activationPts = Math.min(30, Math.round((stats.activated / Math.max(1, stats.total)) * 30));
+      const meetingPts = Math.min(40, Math.round((stats.meetings / 5) * 40));
+      const warmPts = Math.min(18, Math.round((stats.warm / 8) * 18));
+      const qualityPts = Math.min(12, Math.round((stats.withPhone / Math.max(1, stats.total)) * 12));
+      return Math.min(100, activationPts + meetingPts + warmPts + qualityPts);
+    }
+
+    function scoreToGrade(score) {
+      if (score >= 88) return 'Grado A';
+      if (score >= 80) return 'Grado A-';
+      if (score >= 73) return 'Grado B+';
+      if (score >= 65) return 'Grado B';
+      return 'Grado C+';
+    }
+
+    function renderKPIsAndCharts(payload) {
+      const records = payload.records || [];
+      allRecords = records;
+      const total = records.length;
+
+      document.querySelectorAll('.totalCountSpan').forEach(el => { el.textContent = total; });
+
+      const counts = {
+        'Reunión agendada': 0,
+        'Interés / Seguimiento activo': 0,
+        'Contactado': 0,
+        'Toque LinkedIn enviado': 0,
+        'No contesta (En reintento)': 0,
+        'Por contactar': 0,
+        'Sin interés actual': 0,
+        'Descartado / Cambio cargo': 0
+      };
+
+      let withPhone = 0, withEmail = 0, withLinkedin = 0, withHubspot = 0;
+      let callsMade = 0, linkedinTouches = 0;
+
+      const bdrStats = {
+        Sofia: { total: 0, meetings: 0, warm: 0, touched: 0, calls: 0 },
+        Majo: { total: 0, meetings: 0, warm: 0, touched: 0, calls: 0 }
+      };
+
+      const segments = {
+        'Dueños de Carga (Retail/Agro)': 0,
+        'Transportistas': 0,
+        'Forwarders y Op. Logísticos': 0,
+        'Terminales Portuarios': 0,
+        'Depósitos': 0,
+        'Gremios y Aduanas': 0
+      };
+
+      records.forEach(r => {
+        counts[r.categoria] = (counts[r.categoria] || 0) + 1;
+        if (r.hasPhone) withPhone++;
+        if (r.hasEmail) withEmail++;
+        if (r.hasLinkedin) withLinkedin++;
+        if (r.hasHubspot) withHubspot++;
+
+        const cLower = (r.canal || '').toLowerCase();
+        if (cLower.includes('llamada')) callsMade++;
+        if (cLower.includes('linkedin')) linkedinTouches++;
+
+        const bKey = r.bdr === 'Majo' ? 'Majo' : 'Sofia';
+        bdrStats[bKey].total++;
+        if (r.categoria === 'Reunión agendada') bdrStats[bKey].meetings++;
+        if (r.categoria === 'Interés / Seguimiento activo') bdrStats[bKey].warm++;
+        if (r.categoria !== 'Por contactar') bdrStats[bKey].touched++;
+        if (cLower.includes('llamada')) bdrStats[bKey].calls++;
+
+        const seg = classifySegment(r.tipo);
+        segments[seg] = (segments[seg] || 0) + 1;
+      });
+
+      const pending = counts['Por contactar'] || 0;
+      const activated = total - pending;
+      const activatedPct = Math.round((activated / Math.max(1, total)) * 100);
+      const meetings = counts['Reunión agendada'] || 0;
+      const warm = counts['Interés / Seguimiento activo'] || 0;
+      const closedOut = (counts['Sin interés actual'] || 0) + (counts['Descartado / Cambio cargo'] || 0);
+
+      const score = computeCommercialScore({ total, activated, meetings, warm, withPhone });
+
+      // Update Top Scorecard
+      document.getElementById('kpiScore').textContent = score;
+      document.getElementById('kpiGradeBadge').textContent = scoreToGrade(score);
+      document.getElementById('kpiMeetings').textContent = meetings;
+      document.getElementById('kpiMeetingsPct').textContent = `${Math.round((meetings / 5) * 100)}% de la meta`;
+
+      document.getElementById('kpiActivatedPct').textContent = `${activatedPct}%`;
+      document.getElementById('kpiActivatedRatio').textContent = `(${activated}/${total})`;
+      document.getElementById('kpiActivatedDesc').innerHTML =
+        `<strong class="text-slate-800">¿Qué significa?</strong> Ya se activaron ${activated} de ${total} contactos entre llamadas telefónicas y LinkedIn. Solo quedan ${pending} por iniciar.`;
+
+      const meetingCompanies = records.filter(r => r.categoria === 'Reunión agendada').map(r => r.empresa);
+      document.getElementById('kpiMeetingsCard').textContent = `${meetings} Agendadas`;
+      document.getElementById('kpiMeetingsCardDesc').innerHTML =
+        `<strong class="text-slate-800">¿Qué significa?</strong> Reuniones cerradas con <strong class="text-slate-900">${meetingCompanies.join(' y ') || 'prospectos'}</strong>. Faltan ${Math.max(0, 5 - meetings)} pilotos para la meta del 18-Dic.`;
+
+      document.getElementById('kpiWarmLeads').textContent = `${warm} en Seguimiento`;
+      document.getElementById('kpiChannelsDesc').innerHTML =
+        `<strong class="text-slate-800">¿Qué significa?</strong> ${callsMade} contactos abordados por llamada directa y ${linkedinTouches} vía LinkedIn Sales Navigator (${Math.round((withPhone / total) * 100)}% con teléfono verificado).`;
+
+      document.getElementById('compCoverageNow').textContent = `${activatedPct}%`;
+      document.getElementById('compNoAnswerNow').textContent = counts['No contesta (En reintento)'] || 0;
+      document.getElementById('compDiscardedNow').textContent = closedOut;
+
+      document.getElementById('sofiaTotalSpan').textContent = bdrStats.Sofia.total;
+      document.getElementById('majoTotalSpan').textContent = bdrStats.Majo.total;
+
+      // Sync status header
+      const syncDate = payload.syncedAt ? new Date(payload.syncedAt) : new Date();
+      const timeStr = syncDate.toLocaleTimeString('es-CL', { hour: '2-digit', minute: '2-digit' });
+      const isLiveApi = payload.mode === 'live_google_api' || payload.mode === 'live_google_sheet';
+      document.getElementById('syncStatusText').textContent = isLiveApi
+        ? `Conectado en vivo a Google Sheets (${timeStr})`
+        : `Datos sincronizados (${timeStr})`;
+      document.getElementById('lastUpdatedLabel').textContent =
+        `Corte actualizado al ${syncDate.toLocaleDateString('es-CL', { day: '2-digit', month: 'long', year: 'numeric' })}`;
+
+      // Funnel Legend
+      const legendItems = [
+        { label: 'Reunión agendada', val: meetings, color: 'bg-emerald-500', bold: 'text-emerald-700' },
+        { label: 'Interés / Pide propuesta', val: warm, color: 'bg-amber-500', bold: 'text-amber-700' },
+        { label: 'Toque LinkedIn enviado', val: counts['Toque LinkedIn enviado'] + counts['Contactado'], color: 'bg-blue-500', bold: 'text-slate-900' },
+        { label: 'No contesta (Reintento)', val: counts['No contesta (En reintento)'], color: 'bg-indigo-400', bold: 'text-slate-900' },
+        { label: 'Por contactar', val: pending, color: 'bg-slate-300', bold: 'text-slate-900' },
+        { label: 'Sin interés / Cambio cargo', val: closedOut, color: 'bg-rose-400', bold: 'text-slate-700' }
+      ];
+      document.getElementById('funnelLegendBox').innerHTML = legendItems.map(it => `
+        <div class="flex items-center space-x-2">
+          <span class="w-2.5 h-2.5 rounded-full ${it.color} shrink-0"></span>
+          <span class="text-slate-600 truncate">${it.label}: <strong class="${it.bold}">${it.val}</strong></span>
+        </div>
+      `).join('');
+
+      // Rebuild Charts cleanly
+      Object.values(chartInstances).forEach(ch => ch && ch.destroy());
+
+      chartInstances.funnel = new Chart(document.getElementById('funnelChart').getContext('2d'), {
+        type: 'doughnut',
+        data: {
+          labels: legendItems.map(i => i.label),
+          datasets: [{
+            data: legendItems.map(i => i.val),
+            backgroundColor: ['#10B981', '#F59E0B', '#3B82F6', '#818CF8', '#CBD5E1', '#FB7185'],
+            borderWidth: 2,
+            borderColor: '#FFFFFF'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false }
           },
-          {
-            label: 'Reuniones Agendadas',
-            data: [1, 0],
-            backgroundColor: '#10B981',
-            borderRadius: 6
-          }
-        ]
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: {
-          legend: { position: 'bottom', labels: { font: { family: 'Inter', size: 11 } } }
-        },
-        scales: {
-          y: { beginAtZero: true }
-        }
-      }
-    });
-
-    // Filter Table by BDR
-    function filterTable() {
-      const selected = document.getElementById('bdrFilter').value;
-      const rows = document.querySelectorAll('#accountsTableBody tr');
-      rows.forEach(row => {
-        const bdr = row.getAttribute('data-bdr');
-        if (selected === 'ALL' || bdr === selected) {
-          row.style.display = '';
-        } else {
-          row.style.display = 'none';
+          cutout: '66%'
         }
       });
+
+      chartInstances.bdr = new Chart(document.getElementById('bdrChart').getContext('2d'), {
+        type: 'bar',
+        data: {
+          labels: ['Sofía Tula', 'Majo León'],
+          datasets: [
+            {
+              label: 'Total Asignadas',
+              data: [bdrStats.Sofia.total, bdrStats.Majo.total],
+              backgroundColor: '#CBD5E1',
+              borderRadius: 6
+            },
+            {
+              label: 'Llamadas Ejecutadas',
+              data: [bdrStats.Sofia.calls, bdrStats.Majo.calls],
+              backgroundColor: '#3B82F6',
+              borderRadius: 6
+            },
+            {
+              label: 'Reuniones + Interés Activo',
+              data: [bdrStats.Sofia.meetings + bdrStats.Sofia.warm, bdrStats.Majo.meetings + bdrStats.Majo.warm],
+              backgroundColor: '#10B981',
+              borderRadius: 6
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { font: { family: 'Inter', size: 11 } } }
+          },
+          scales: { y: { beginAtZero: true } }
+        }
+      });
+
+      const pct = n => Math.round((n / Math.max(1, total)) * 100);
+      chartInstances.channels = new Chart(document.getElementById('channelsChart').getContext('2d'), {
+        type: 'bar',
+        data: {
+          labels: ['LinkedIn Verificado', 'Correo Corporativo', 'Teléfono Directo', 'Llamada ya Ejecutada'],
+          datasets: [{
+            label: '% sobre la Base',
+            data: [pct(withLinkedin), pct(withEmail), pct(withPhone), pct(callsMade)],
+            backgroundColor: ['#2563EB', '#0D9488', '#4F46E5', '#0284C7'],
+            borderRadius: 6
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: { x: { max: 100, ticks: { callback: v => v + '%' } } },
+          plugins: { legend: { display: false } }
+        }
+      });
+
+      chartInstances.industry = new Chart(document.getElementById('industryChart').getContext('2d'), {
+        type: 'bar',
+        data: {
+          labels: ['Dueños Carga', 'Forwarders/Op.', 'Transportistas', 'Terminales', 'Gremios/Aduana', 'Depósitos'],
+          datasets: [{
+            label: 'Contactos',
+            data: [
+              segments['Dueños de Carga (Retail/Agro)'],
+              segments['Forwarders y Op. Logísticos'],
+              segments['Transportistas'],
+              segments['Terminales Portuarios'],
+              segments['Gremios y Aduanas'],
+              segments['Depósitos']
+            ],
+            backgroundColor: '#3B82F6',
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { y: { beginAtZero: true } }
+        }
+      });
+
+      renderAccountsTable();
     }
+
+    function badgeForCategory(cat) {
+      switch (cat) {
+        case 'Reunión agendada':
+          return 'bg-emerald-100 text-emerald-800 font-bold';
+        case 'Interés / Seguimiento activo':
+          return 'bg-amber-100 text-amber-800 font-semibold';
+        case 'Toque LinkedIn enviado':
+          return 'bg-blue-50 text-blue-700 font-medium';
+        case 'No contesta (En reintento)':
+          return 'bg-indigo-50 text-indigo-700 font-medium';
+        case 'Contactado':
+          return 'bg-sky-100 text-sky-800 font-medium';
+        case 'Sin interés actual':
+        case 'Descartado / Cambio cargo':
+          return 'bg-rose-50 text-rose-700 font-medium';
+        default:
+          return 'bg-slate-100 text-slate-700 font-medium';
+      }
+    }
+
+    function categoryRank(cat) {
+      const order = {
+        'Reunión agendada': 1,
+        'Interés / Seguimiento activo': 2,
+        'Contactado': 3,
+        'No contesta (En reintento)': 4,
+        'Toque LinkedIn enviado': 5,
+        'Por contactar': 6,
+        'Sin interés actual': 7,
+        'Descartado / Cambio cargo': 8
+      };
+      return order[cat] || 9;
+    }
+
+    function renderAccountsTable() {
+      const bdrSel = document.getElementById('bdrFilter').value;
+      const statusSel = document.getElementById('statusFilter').value;
+      const query = (document.getElementById('searchInput').value || '').toLowerCase().trim();
+
+      const filtered = allRecords
+        .filter(r => {
+          if (bdrSel !== 'ALL' && r.bdr !== bdrSel) return false;
+          if (statusSel === 'HOT') {
+            if (r.categoria !== 'Reunión agendada' && r.categoria !== 'Interés / Seguimiento activo') return false;
+          } else if (statusSel === 'Sin interés actual') {
+            if (r.categoria !== 'Sin interés actual' && r.categoria !== 'Descartado / Cambio cargo') return false;
+          } else if (statusSel !== 'ALL' && r.categoria !== statusSel) {
+            return false;
+          }
+          if (query) {
+            const hay = `${r.empresa} ${r.nombre} ${r.cargo} ${r.tipo} ${r.comentarios}`.toLowerCase();
+            if (!hay.includes(query)) return false;
+          }
+          return true;
+        })
+        .sort((a, b) => {
+          const diff = categoryRank(a.categoria) - categoryRank(b.categoria);
+          if (diff !== 0) return diff;
+          return (a.prioridad || 'C').localeCompare(b.prioridad || 'C');
+        });
+
+      const tbody = document.getElementById('accountsTableBody');
+      tbody.innerHTML = filtered.map(r => {
+        const bdrLabel = r.bdr === 'Majo'
+          ? '<span class="font-medium text-purple-700">Majo León</span>'
+          : '<span class="font-medium text-brand-700">Sofía Tula</span>';
+        const canalIcon = (r.canal || '').toLowerCase().includes('llamada') ? '📞 Llamada' : '💼 LinkedIn';
+        const note = r.comentarios
+          ? `<span class="text-slate-700">${r.comentarios}</span>`
+          : `<span class="text-slate-400">En secuencia (${r.canal})</span>`;
+
+        return `
+          <tr class="hover:bg-slate-50/80 transition-colors">
+            <td class="py-3 px-3 font-bold text-slate-900">${r.empresa}</td>
+            <td class="py-3 px-3 text-slate-600">${r.tipo}</td>
+            <td class="py-3 px-3">
+              <div class="font-medium text-slate-800">${r.nombre}</div>
+              <div class="text-[11px] text-slate-500">${r.cargo}</div>
+            </td>
+            <td class="py-3 px-3 text-slate-600 whitespace-nowrap">${canalIcon}</td>
+            <td class="py-3 px-3 whitespace-nowrap">${bdrLabel}</td>
+            <td class="py-3 px-3 text-center whitespace-nowrap">
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] ${badgeForCategory(r.categoria)}">
+                ${r.categoria}
+              </span>
+            </td>
+            <td class="py-3 px-3 max-w-xs">${note}</td>
+          </tr>
+        `;
+      }).join('');
+
+      document.getElementById('tableCounterText').textContent =
+        `Mostrando ${filtered.length} de ${allRecords.length} contactos en la hoja`;
+    }
+
+    async function loadDashboardData(manual = false) {
+      if (manual) {
+        document.getElementById('syncStatusText').textContent = 'Actualizando datos...';
+      }
+      try {
+        const resp = await fetch(`/api/sheets?t=${Date.now()}`);
+        if (resp.ok) {
+          const payload = await resp.json();
+          if (payload && Array.isArray(payload.records)) {
+            renderKPIsAndCharts(payload);
+            return;
+          }
+        }
+      } catch (_) {
+        // Fallback local si se abre index.html directo o sin serverless
+      }
+
+      try {
+        const fallbackResp = await fetch(`./data/contacts.json?t=${Date.now()}`);
+        if (fallbackResp.ok) {
+          const payload = await fallbackResp.json();
+          renderKPIsAndCharts(payload);
+        }
+      } catch (err) {
+        document.getElementById('syncStatusText').textContent = 'Modo sin conexión';
+      }
+    }
+
+    updateCountdown();
+    loadDashboardData();
+    // Auto-refresco cada 2 minutos mientras la pestaña esté abierta
+    setInterval(() => loadDashboardData(false), 120000);
   </script>
 </body>
 </html>
