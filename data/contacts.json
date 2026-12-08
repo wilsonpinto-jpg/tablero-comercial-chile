@@ -1,7 +1,6 @@
 {
-  "mode": "synced_snapshot",
-  "syncedAt": "2026-12-07T13:57:31.768Z",
-  "sheetLastModified": "2026-12-04T16:24:09Z",
+  "mode": "live_google_sheet",
+  "syncedAt": "2026-12-08T03:42:42.550Z",
   "total": 91,
   "records": [
     {
@@ -33,12 +32,12 @@
       "hasEmail": true,
       "hasPhone": false,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Por contactar",
-      "categoria": "Por contactar",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "Sin datos de Contacto",
+      "categoria": "Toque LinkedIn enviado",
+      "canal": "Llamada",
+      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 3,
@@ -71,10 +70,10 @@
       "hasLinkedin": true,
       "hasHubspot": false,
       "bdr": "Sofia",
-      "estadoOriginal": "Por contactar",
-      "categoria": "Por contactar",
+      "estadoOriginal": "Sin datos de Contacto",
+      "categoria": "Toque LinkedIn enviado",
       "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "comentarios": "7/12/2026 No tiene teléfonos para contactarlo"
     },
     {
       "id": 5,
@@ -231,12 +230,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "Descartado",
+      "categoria": "Descartado / Cambio cargo",
+      "canal": "Llamada",
+      "comentarios": "7/12/2026 No esta interesado"
     },
     {
       "id": 14,
@@ -267,12 +266,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "7/12/2026"
     },
     {
       "id": 16,
@@ -285,12 +284,12 @@
       "hasEmail": true,
       "hasPhone": false,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
+      "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "canal": "Llamada",
+      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 17,
@@ -303,12 +302,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "Contactado",
+      "categoria": "Interés / Seguimiento activo",
+      "canal": "Llamada",
+      "comentarios": "7/12/2026 Llamar el día miercoles para agendar espacio"
     },
     {
       "id": 18,
@@ -321,12 +320,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "7/12/2026"
     },
     {
       "id": 19,
@@ -339,12 +338,12 @@
       "hasEmail": true,
       "hasPhone": false,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
+      "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "canal": "Llamada",
+      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 20,
@@ -375,12 +374,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "7/12/2026"
     },
     {
       "id": 22,
@@ -393,12 +392,12 @@
       "hasEmail": true,
       "hasPhone": false,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
+      "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "canal": "Llamada",
+      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 23,
@@ -429,12 +428,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "Contactado",
+      "categoria": "Interés / Seguimiento activo",
+      "canal": "Llamada",
+      "comentarios": "7/12/2026 Volver a llamar"
     },
     {
       "id": 25,
@@ -447,12 +446,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "7/12/2026"
     },
     {
       "id": 26,
@@ -485,10 +484,10 @@
       "hasLinkedin": true,
       "hasHubspot": false,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
+      "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "canal": "Llamada",
+      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 28,
