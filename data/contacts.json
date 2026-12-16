@@ -1,7 +1,9 @@
 {
   "mode": "live_google_sheet",
-  "syncedAt": "2026-12-16T05:40:28.541Z",
-  "total": 91,
+  "sourceSpreadsheetId": "1gjW9sdWtzDeejpxOMzxu4lZ8fhYbHU3aXTHs2VYBs3M",
+  "sourceTab": "Base Portuaria Chile Sofi y Majo",
+  "syncedAt": "2026-12-16T13:25:17.594Z",
+  "total": 92,
   "records": [
     {
       "id": 1,
@@ -18,8 +20,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026 - -10/12/2026"
     },
     {
       "id": 2,
@@ -36,8 +38,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2026 -- -14/12/26 Teléfono fijo equivcado -  7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 3,
@@ -55,7 +57,7 @@
       "estadoOriginal": "Reunión agendada",
       "categoria": "Reunión agendada",
       "canal": "Llamada",
-      "comentarios": "25/11 a las 3:30 hora Chile"
+      "comentarios": "Agende reunión el 12de enero 2027 --- 25/11 a las 3:30 hora Chile"
     },
     {
       "id": 4,
@@ -68,12 +70,12 @@
       "hasEmail": true,
       "hasPhone": false,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
       "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": "7/12/2026 No tiene teléfonos para contactarlo"
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2027 - - - 7/12/2026 No tiene teléfonos para contactarlo"
     },
     {
       "id": 5,
@@ -90,8 +92,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026 - -10/12/2026"
     },
     {
       "id": 6,
@@ -104,12 +106,12 @@
       "hasEmail": false,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026"
     },
     {
       "id": 7,
@@ -127,7 +129,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "4/12/2026"
+      "comentarios": "14/12/26 No contestan, número sin whatsapp. -  4/12/2026"
     },
     {
       "id": 8,
@@ -142,10 +144,10 @@
       "hasLinkedin": true,
       "hasHubspot": false,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
+      "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2027 ---29/11/2026 No tiene correo, no esta creado en el crm"
     },
     {
       "id": 9,
@@ -162,8 +164,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": "4/12/2026"
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026 -  -  - 4/12/2026"
     },
     {
       "id": 10,
@@ -178,10 +180,10 @@
       "hasLinkedin": true,
       "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "No contesta",
-      "categoria": "No contesta (En reintento)",
+      "estadoOriginal": "Descartado",
+      "categoria": "Descartado / Cambio cargo",
       "canal": "Llamada",
-      "comentarios": "4/12/2026"
+      "comentarios": "14/12/26  En un correo manifesto no tener interes, además no contestan, número sin whatsapp. -  4/12/2026"
     },
     {
       "id": 11,
@@ -216,8 +218,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": "4/12/2026"
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026 -  -  - 4/12/2026"
     },
     {
       "id": 13,
@@ -234,8 +236,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "Descartado",
       "categoria": "Descartado / Cambio cargo",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026 No esta interesado"
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2027 - - - 7/12/2026 No esta interesado"
     },
     {
       "id": 14,
@@ -250,10 +252,10 @@
       "hasLinkedin": true,
       "hasHubspot": false,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
+      "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2027 ---29/11/2026 No tiene correo, no esta creado en el crm"
     },
     {
       "id": 15,
@@ -270,8 +272,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026"
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026 -- -- 7/12/2026"
     },
     {
       "id": 16,
@@ -288,8 +290,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2026 ---- 7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 17,
@@ -324,8 +326,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026"
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026 -- -- 7/12/2026"
     },
     {
       "id": 19,
@@ -342,8 +344,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2026 ---- 7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 20,
@@ -356,12 +358,12 @@
       "hasEmail": false,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026"
     },
     {
       "id": 21,
@@ -378,8 +380,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026"
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026 -- -- 7/12/2026"
     },
     {
       "id": 22,
@@ -396,8 +398,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2026 ---- 7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 23,
@@ -410,12 +412,12 @@
       "hasEmail": false,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026"
     },
     {
       "id": 24,
@@ -430,10 +432,10 @@
       "hasLinkedin": true,
       "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Contactado",
-      "categoria": "Interés / Seguimiento activo",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026 Volver a llamar"
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Whatsapp",
+      "comentarios": "15/12/2026 -- -- 7/12/2026"
     },
     {
       "id": 25,
@@ -450,8 +452,8 @@
       "bdr": "Sofia",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026"
+      "canal": "Whatsapp",
+      "comentarios": "15/12/2026 -- -- 7/12/2026"
     },
     {
       "id": 26,
@@ -464,12 +466,12 @@
       "hasEmail": false,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026"
     },
     {
       "id": 27,
@@ -482,12 +484,12 @@
       "hasEmail": true,
       "hasPhone": false,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
       "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "Llamada",
-      "comentarios": "7/12/2026 Solo esta el número de la empresa y no contestan"
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2026 ---- 7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 28,
@@ -500,12 +502,12 @@
       "hasEmail": false,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026"
     },
     {
       "id": 29,
@@ -518,12 +520,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Whatsapp",
+      "comentarios": "15/12/2026 -- -- 9/12/2026"
     },
     {
       "id": 30,
@@ -536,12 +538,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Whatsapp",
+      "comentarios": "15/12/2026 -- -- 9/12/2026"
     },
     {
       "id": 31,
@@ -554,12 +556,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Whatsapp",
+      "comentarios": "15/12/2026 -- -- 9/12/2026"
     },
     {
       "id": 32,
@@ -572,12 +574,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Whatsapp",
+      "comentarios": "15/12/2026 -- -- 9/12/2026"
     },
     {
       "id": 33,
@@ -590,12 +592,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Whatsapp",
+      "comentarios": "15/12/2026 -- -- 9/12/2026"
     },
     {
       "id": 34,
@@ -608,12 +610,12 @@
       "hasEmail": true,
       "hasPhone": false,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "Descartado",
+      "categoria": "Descartado / Cambio cargo",
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2027 me indico por linkedin que no le interesa- - - 29/11/2026 No tiene teléfonos para contactarlo"
     },
     {
       "id": 35,
@@ -626,12 +628,12 @@
       "hasEmail": true,
       "hasPhone": false,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
+      "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2027 - - - 29/11/2026 No tiene teléfonos para contactarlo"
     },
     {
       "id": 36,
@@ -644,12 +646,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
     },
     {
       "id": 37,
@@ -662,12 +664,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
     },
     {
       "id": 38,
@@ -680,12 +682,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
     },
     {
       "id": 39,
@@ -700,10 +702,10 @@
       "hasLinkedin": true,
       "hasHubspot": false,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
+      "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2027 ---29/11/2026 No tiene correo, no esta creado en el crm"
     },
     {
       "id": 40,
@@ -716,12 +718,12 @@
       "hasEmail": false,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026"
     },
     {
       "id": 41,
@@ -734,12 +736,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Whatsapp",
+      "comentarios": "15/12/2026 -- -- 9/12/2026"
     },
     {
       "id": 42,
@@ -752,12 +754,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
     },
     {
       "id": 43,
@@ -770,12 +772,12 @@
       "hasEmail": true,
       "hasPhone": false,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
+      "estadoOriginal": "Sin datos de Contacto",
       "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "canal": "2 Token Linkedin",
+      "comentarios": "15/12/2026 ---- 7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
       "id": 44,
@@ -788,12 +790,12 @@
       "hasEmail": true,
       "hasPhone": true,
       "hasLinkedin": true,
-      "hasHubspot": false,
+      "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "Mensaje LinkedIn",
-      "categoria": "Toque LinkedIn enviado",
-      "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
     },
     {
       "id": 45,
@@ -810,8 +812,8 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
       "id": 46,
@@ -862,8 +864,8 @@
       "hasLinkedin": true,
       "hasHubspot": true,
       "bdr": "Majo",
-      "estadoOriginal": "Contactado",
-      "categoria": "Contactado",
+      "estadoOriginal": "Descartado",
+      "categoria": "Descartado / Cambio cargo",
       "canal": "Llamada",
       "comentarios": "No es el encargado"
     },
@@ -881,9 +883,9 @@
       "hasHubspot": true,
       "bdr": "Majo",
       "estadoOriginal": "Contactado",
-      "categoria": "Contactado",
+      "categoria": "Interés / Seguimiento activo",
       "canal": "Llamada",
-      "comentarios": "No se encontraba"
+      "comentarios": "Solicita correo 14/12/2026"
     },
     {
       "id": 50,
@@ -900,8 +902,8 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
       "id": 51,
@@ -918,8 +920,8 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
       "id": 52,
@@ -935,9 +937,9 @@
       "hasHubspot": true,
       "bdr": "Majo",
       "estadoOriginal": "Contactado",
-      "categoria": "Interés / Seguimiento activo",
+      "categoria": "Reunión agendada",
       "canal": "Llamada",
-      "comentarios": "Solicita correo ( Hacer seguimiento estaba en reu cuando lo llame"
+      "comentarios": "SE AGENDA REUNION PARA EL DIA 19 DE ENERO A LAS 12:00"
     },
     {
       "id": 53,
@@ -1027,7 +1029,7 @@
       "estadoOriginal": "Contactado",
       "categoria": "Interés / Seguimiento activo",
       "canal": "Llamada",
-      "comentarios": "LLAMAR MAÑANA 27/NOV PARA REVISAR SI PUEDE"
+      "comentarios": "Indica que contactar a andres Valdes"
     },
     {
       "id": 58,
@@ -1049,6 +1051,24 @@
     },
     {
       "id": 59,
+      "ola": "-",
+      "prioridad": "B",
+      "tipo": "Forwarder",
+      "empresa": "Charter Link Logistics",
+      "cargo": "Head of Information Technology",
+      "nombre": "Andres Valdes Piña",
+      "hasEmail": true,
+      "hasPhone": true,
+      "hasLinkedin": true,
+      "hasHubspot": false,
+      "bdr": "Majo",
+      "estadoOriginal": "No contesta",
+      "categoria": "No contesta (En reintento)",
+      "canal": "Llamada",
+      "comentarios": "14/12/2026"
+    },
+    {
+      "id": 60,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (alimentos)",
@@ -1066,7 +1086,7 @@
       "comentarios": "Solicita correo patra revisar"
     },
     {
-      "id": 60,
+      "id": 61,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (forestal)",
@@ -1084,7 +1104,7 @@
       "comentarios": "Solicita correo patra revisar"
     },
     {
-      "id": 61,
+      "id": 62,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (fruta, reefer)",
@@ -1099,10 +1119,10 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": ""
+      "comentarios": "14/12/2026 No tiene whatsapp"
     },
     {
-      "id": 62,
+      "id": 63,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (vino y licores)",
@@ -1116,11 +1136,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 63,
+      "id": 64,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Servicios de exportación",
@@ -1132,13 +1152,13 @@
       "hasLinkedin": true,
       "hasHubspot": true,
       "bdr": "Majo",
-      "estadoOriginal": "No contesta",
-      "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "estadoOriginal": "Contactado",
+      "categoria": "Interés / Seguimiento activo",
+      "canal": "Whatsapp",
+      "comentarios": "LLAMAR LUEGO SE ENCONTRABA OCUPADA"
     },
     {
-      "id": 64,
+      "id": 65,
       "ola": "2",
       "prioridad": "C",
       "tipo": "Forwarder",
@@ -1152,11 +1172,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 65,
+      "id": 66,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (alimentos)",
@@ -1170,11 +1190,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 66,
+      "id": 67,
       "ola": "1",
       "prioridad": "C",
       "tipo": "Transportista",
@@ -1188,11 +1208,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 67,
+      "id": 68,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (vehículos)",
@@ -1206,11 +1226,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "1 Token Linkedin",
+      "canal": "Llamada",
       "comentarios": ""
     },
     {
-      "id": 68,
+      "id": 69,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Importador",
@@ -1224,11 +1244,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 69,
+      "id": 70,
       "ola": "1",
       "prioridad": "C",
       "tipo": "Transportista",
@@ -1246,7 +1266,7 @@
       "comentarios": "Por ahora no le interesa quizas el otro año"
     },
     {
-      "id": 70,
+      "id": 71,
       "ola": "2",
       "prioridad": "C",
       "tipo": "Forwarder digital",
@@ -1261,10 +1281,10 @@
       "estadoOriginal": "Por contactar",
       "categoria": "Por contactar",
       "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "comentarios": "No responde al numero no hay whatsapp"
     },
     {
-      "id": 71,
+      "id": 72,
       "ola": "2",
       "prioridad": "B",
       "tipo": "Forwarder",
@@ -1282,7 +1302,7 @@
       "comentarios": "No hay numero"
     },
     {
-      "id": 72,
+      "id": 73,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (industrial)",
@@ -1296,11 +1316,11 @@
       "bdr": "Majo",
       "estadoOriginal": "Contactado",
       "categoria": "Interés / Seguimiento activo",
-      "canal": "Llamada",
+      "canal": "Whatsapp",
       "comentarios": "Solicito le escriban al watsapp para ver su agenda"
     },
     {
-      "id": 73,
+      "id": 74,
       "ola": "5",
       "prioridad": "C",
       "tipo": "Terminal",
@@ -1318,7 +1338,7 @@
       "comentarios": ""
     },
     {
-      "id": 74,
+      "id": 75,
       "ola": "5",
       "prioridad": "C",
       "tipo": "Terminal",
@@ -1332,11 +1352,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 75,
+      "id": 76,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Importador (retail)",
@@ -1350,11 +1370,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 76,
+      "id": 77,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Importador (industrial)",
@@ -1368,11 +1388,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 77,
+      "id": 78,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (salmón, reefer)",
@@ -1390,7 +1410,7 @@
       "comentarios": ""
     },
     {
-      "id": 78,
+      "id": 79,
       "ola": "5",
       "prioridad": "B",
       "tipo": "Terminal",
@@ -1408,7 +1428,7 @@
       "comentarios": "No le interesa"
     },
     {
-      "id": 79,
+      "id": 80,
       "ola": "4",
       "prioridad": "B",
       "tipo": "Depósito y transporte",
@@ -1426,7 +1446,7 @@
       "comentarios": ""
     },
     {
-      "id": 80,
+      "id": 81,
       "ola": "4",
       "prioridad": "B",
       "tipo": "Depósito y transporte",
@@ -1444,7 +1464,7 @@
       "comentarios": ""
     },
     {
-      "id": 81,
+      "id": 82,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (retail)",
@@ -1462,7 +1482,7 @@
       "comentarios": ""
     },
     {
-      "id": 82,
+      "id": 83,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (fruta, reefer)",
@@ -1480,7 +1500,7 @@
       "comentarios": "Cualga no le interesa"
     },
     {
-      "id": 83,
+      "id": 84,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (industrial)",
@@ -1498,7 +1518,7 @@
       "comentarios": ""
     },
     {
-      "id": 84,
+      "id": 85,
       "ola": "5",
       "prioridad": "B",
       "tipo": "Operador portuario",
@@ -1513,10 +1533,10 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": ""
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 85,
+      "id": 86,
       "ola": "5",
       "prioridad": "B",
       "tipo": "Operador portuario",
@@ -1531,10 +1551,10 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": ""
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 86,
+      "id": 87,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (vino)",
@@ -1552,7 +1572,7 @@
       "comentarios": "Indica que ya no labora en esta area"
     },
     {
-      "id": 87,
+      "id": 88,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Exportador (vino)",
@@ -1570,7 +1590,7 @@
       "comentarios": ""
     },
     {
-      "id": 88,
+      "id": 89,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Exportador (vino)",
@@ -1582,13 +1602,13 @@
       "hasLinkedin": true,
       "hasHubspot": true,
       "bdr": "Majo",
-      "estadoOriginal": "No contesta",
-      "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "estadoOriginal": "Descartado",
+      "categoria": "Descartado / Cambio cargo",
+      "canal": "Whatsapp",
+      "comentarios": "Indica que se encarga solamente de los despachos"
     },
     {
-      "id": 89,
+      "id": 90,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Exportador (vino)",
@@ -1602,11 +1622,11 @@
       "bdr": "Majo",
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
-      "canal": "Llamada",
-      "comentarios": ""
+      "canal": "Whatsapp",
+      "comentarios": "14/12/2026"
     },
     {
-      "id": 90,
+      "id": 91,
       "ola": "2",
       "prioridad": "B",
       "tipo": "Operador logístico portuario",
@@ -1624,7 +1644,7 @@
       "comentarios": ""
     },
     {
-      "id": 91,
+      "id": 92,
       "ola": "-",
       "prioridad": "B",
       "tipo": "Operador logístico portuario",

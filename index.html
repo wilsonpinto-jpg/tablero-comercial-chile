@@ -74,9 +74,9 @@
             <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
             <span>Actualizar</span>
           </button>
-          <a href="https://docs.google.com/spreadsheets/d/1N5GcR1C6sbYsK94FB8h1TTUBI45QSUn8bJ7qTQx5ZDE/edit#gid=1071449918" target="_blank" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors border border-slate-300">
+          <a href="https://docs.google.com/spreadsheets/d/1gjW9sdWtzDeejpxOMzxu4lZ8fhYbHU3aXTHs2VYBs3M/edit#gid=179466533" target="_blank" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors border border-slate-300">
             <i data-lucide="file-spreadsheet" class="w-4 h-4 text-emerald-600"></i>
-            <span>Abrir Hoja Sofi y Majo</span>
+            <span>Abrir Hoja Activa (Bases Sofía)</span>
           </a>
         </div>
       </div>
@@ -202,16 +202,16 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-5">
         <div class="p-4 rounded-xl border border-blue-200 bg-blue-50/40">
           <p class="text-xs font-semibold text-brand-700 uppercase">1. Salto en Cobertura</p>
-          <p class="text-lg font-bold text-slate-900 mt-1">De 8% a <span id="compCoverageNow">93%</span> tocado</p>
-          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
-            El 25 de noviembre había 82 cuentas sin tocar. Hoy ya se ejecutaron llamadas directas sobre 43 contactos y mensajes InMail/LinkedIn sobre los 48 restantes.
+          <p class="text-lg font-bold text-slate-900 mt-1">De 8% a <span id="compCoverageNow">96%</span> tocado</p>
+          <p id="compCoverageDesc" class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            El 25 de noviembre había 82 cuentas sin tocar. Hoy prácticamente toda la base ya fue abordada por llamada, WhatsApp y LinkedIn.
           </p>
         </div>
         <div class="p-4 rounded-xl border border-emerald-200 bg-emerald-50/40">
           <p class="text-xs font-semibold text-emerald-700 uppercase">2. Nuevas Oportunidades</p>
-          <p class="text-lg font-bold text-slate-900 mt-1">2 Reuniones + 7 Interesados</p>
-          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
-            Majo sumó la reunión con <strong>Cargo Compass Chile</strong> y abrió 7 conversaciones con decisores que solicitaron propuesta formal o coordinación por WhatsApp.
+          <p id="compOppsTitle" class="text-lg font-bold text-slate-900 mt-1">3 Reuniones + 8 Interesados</p>
+          <p id="compOppsDesc" class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+            Reuniones logradas con AGUNSA, Cargo Compass Chile y Cannon Home, más conversaciones activas pidiendo propuesta o rellamada.
           </p>
         </div>
         <div class="p-4 rounded-xl border border-amber-200 bg-amber-50/40">
@@ -360,45 +360,45 @@
     <!-- Executive Commercial Diagnosis Section -->
     <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
       <div class="flex items-center space-x-2">
-        <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-slate-100 text-slate-800 border border-slate-200">
-          Diagnóstico Profesional Comercial · Corte 7 de Diciembre
+        <span id="diagDateBadge" class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-slate-100 text-slate-800 border border-slate-200">
+          Diagnóstico Profesional Comercial · En Tiempo Real
         </span>
         <span class="text-xs text-slate-400">Lectura Ejecutiva en 60 Segundos</span>
       </div>
-      <h3 class="text-xl font-bold text-slate-900 mt-2">Conclusiones del Avance y Acciones para Cerrar los 5 Pilotos</h3>
+      <h3 class="text-xl font-bold text-slate-900 mt-2">Conclusiones del Avance y Acciones hacia el Cierre de Pilotos</h3>
       
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
         
-        <!-- Pillar 1: Lo que funcionó -->
+        <!-- Pillar 1 -->
         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
           <div class="flex items-center space-x-2 text-brand-700 font-bold text-sm">
             <i data-lucide="trending-up" class="w-4 h-4"></i>
-            <span>1. Conversión Real por Teléfono</span>
+            <span>1. Reuniones Confirmadas para Enero</span>
           </div>
-          <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-            Majo barrió prácticamente toda su base por teléfono: logró la 2ª reunión formal (<strong>Cargo Compass Chile</strong>) y destapó <strong>7 cuentas con interés concreto</strong> que pidieron propuesta por correo o contacto por WhatsApp (destacando <strong>Prodalam, Empresas Ariztía, AgroBerries, Charter Link y Cannon Home</strong>).
+          <p id="diagCard1Text" class="text-xs text-slate-600 mt-2 leading-relaxed">
+            Ya se aseguraron 3 espacios formales: <strong>AGUNSA</strong> (sesión de continuidad el 12 de enero), <strong>Cargo Compass Chile</strong> y <strong>CANNON HOME</strong> (agendada para el 19 de enero a las 12:00).
           </p>
         </div>
 
-        <!-- Pillar 2: Foco Crítico -->
+        <!-- Pillar 2 -->
         <div class="p-4 rounded-xl bg-amber-50/50 border border-amber-200">
           <div class="flex items-center space-x-2 text-amber-800 font-bold text-sm">
             <i data-lucide="phone-forwarded" class="w-4 h-4"></i>
-            <span>2. Cuello de Botella en Ola 1 (Sofía)</span>
+            <span>2. Barrido Completado y Alta No Respuesta</span>
           </div>
-          <p class="text-xs text-slate-700 mt-2 leading-relaxed">
-            En la cartera de Sofía, <strong>34 decisores Tier-1</strong> (incluyendo <strong>Sotraser, Nazar, TRAST y Jorquera</strong>) tienen registrado el primer toque por LinkedIn pero aún no registran llamada telefónica ni estado actualizado, pese a que la mayoría ya cuenta con teléfono directo en la hoja.
+          <p id="diagCard2Text" class="text-xs text-slate-700 mt-2 leading-relaxed">
+            Entre el 14 y 15 de diciembre Sofía completó el barrido de toda su cartera por teléfono, WhatsApp y 2º toque en LinkedIn. El reto actual es la baja contestación telefónica de diciembre (47 contactos sin atender llamada).
           </p>
         </div>
 
-        <!-- Pillar 3: Plan inmediato -->
+        <!-- Pillar 3 -->
         <div class="p-4 rounded-xl bg-emerald-50/50 border border-emerald-200">
           <div class="flex items-center space-x-2 text-emerald-800 font-bold text-sm">
             <i data-lucide="target" class="w-4 h-4"></i>
-            <span>3. Ruta Exacta a los 3 Pilotos Faltantes</span>
+            <span>3. Convertir Seguimientos Antes de Verano</span>
           </div>
-          <p class="text-xs text-slate-700 mt-2 leading-relaxed">
-            Quedan <strong>9 días hábiles</strong> hasta el 18 de diciembre. La ruta más corta para cerrar los 3 pilotos restantes es: <strong>(a)</strong> convertir en reunión esta misma semana a al menos 2 de los 7 interesados de Majo (vía WhatsApp directo a Boris Bustamante de Prodalam y Rodrigo Barrera de Charter Link), y <strong>(b)</strong> pasar de LinkedIn a llamada telefónica inmediata en Sotraser, Nazar, TRAST y Jorquera.
+          <p id="diagCard3Text" class="text-xs text-slate-700 mt-2 leading-relaxed">
+            Cerrar fecha concreta esta semana sobre los prospectos que abrieron conversación: <strong>Empresa Portuaria Valparaíso (Juan Mancilla)</strong>, <strong>ALOG (Bernardo Collao)</strong>, <strong>Prodalam (Boris Bustamante)</strong>, <strong>Empresas Ariztía</strong>, <strong>AgroBerries</strong> y <strong>Gesex</strong> antes del receso de verano chileno.
           </p>
         </div>
 
@@ -505,7 +505,7 @@
         if (r.hasHubspot) withHubspot++;
 
         const cLower = (r.canal || '').toLowerCase();
-        if (cLower.includes('llamada')) callsMade++;
+        if (cLower.includes('llamada') || cLower.includes('whatsapp')) callsMade++;
         if (cLower.includes('linkedin')) linkedinTouches++;
 
         const bKey = r.bdr === 'Majo' ? 'Majo' : 'Sofia';
@@ -513,7 +513,7 @@
         if (r.categoria === 'Reunión agendada') bdrStats[bKey].meetings++;
         if (r.categoria === 'Interés / Seguimiento activo') bdrStats[bKey].warm++;
         if (r.categoria !== 'Por contactar') bdrStats[bKey].touched++;
-        if (cLower.includes('llamada')) bdrStats[bKey].calls++;
+        if (cLower.includes('llamada') || cLower.includes('whatsapp')) bdrStats[bKey].calls++;
 
         const seg = classifySegment(r.tipo);
         segments[seg] = (segments[seg] || 0) + 1;
@@ -539,21 +539,33 @@
       document.getElementById('kpiActivatedDesc').innerHTML =
         `<strong class="text-slate-800">¿Qué significa?</strong> Ya se activaron ${activated} de ${total} contactos entre llamadas telefónicas y LinkedIn. Solo quedan ${pending} por iniciar.`;
 
-      const meetingCompanies = records.filter(r => r.categoria === 'Reunión agendada').map(r => r.empresa);
+      const meetingCompanies = [...new Set(records.filter(r => r.categoria === 'Reunión agendada').map(r => r.empresa))];
+      const warmCompanies = [...new Set(records.filter(r => r.categoria === 'Interés / Seguimiento activo').map(r => r.empresa))].slice(0, 5);
       document.getElementById('kpiMeetingsCard').textContent = `${meetings} Agendadas`;
       document.getElementById('kpiMeetingsCardDesc').innerHTML =
-        `<strong class="text-slate-800">¿Qué significa?</strong> Reuniones cerradas con <strong class="text-slate-900">${meetingCompanies.join(' y ') || 'prospectos'}</strong>. Faltan ${Math.max(0, 5 - meetings)} pilotos para la meta del 18-Dic.`;
+        `<strong class="text-slate-800">¿Qué significa?</strong> Reuniones cerradas con <strong class="text-slate-900">${meetingCompanies.join(', ') || 'prospectos'}</strong>. Faltan ${Math.max(0, 5 - meetings)} pilotos para la meta.`;
 
       document.getElementById('kpiWarmLeads').textContent = `${warm} en Seguimiento`;
+      document.getElementById('kpiWarmLeadsDesc').innerHTML =
+        `<strong class="text-slate-800">¿Qué significa?</strong> Decisores en conversación activa (${warmCompanies.join(', ') || 'en seguimiento'}) que pidieron correo, WhatsApp o nueva llamada.`;
       document.getElementById('kpiChannelsDesc').innerHTML =
-        `<strong class="text-slate-800">¿Qué significa?</strong> ${callsMade} contactos abordados por llamada directa y ${linkedinTouches} vía LinkedIn Sales Navigator (${Math.round((withPhone / total) * 100)}% con teléfono verificado).`;
+        `<strong class="text-slate-800">¿Qué significa?</strong> ${callsMade} contactos gestionados por llamada/WhatsApp y ${linkedinTouches} vía LinkedIn Sales Navigator (${Math.round((withPhone / total) * 100)}% con teléfono verificado).`;
 
       document.getElementById('compCoverageNow').textContent = `${activatedPct}%`;
+      document.getElementById('compCoverageDesc').textContent =
+        `El 25 de noviembre había 82 cuentas sin tocar. Hoy ya se gestionaron ${activated} de ${total} contactos entre llamadas, WhatsApp y LinkedIn.`;
+      document.getElementById('compOppsTitle').textContent = `${meetings} Reuniones + ${warm} Interesados`;
+      document.getElementById('compOppsDesc').innerHTML =
+        `Citas confirmadas con <strong>${meetingCompanies.join(', ')}</strong> y ${warm} decisores adicionales con seguimiento abierto.`;
       document.getElementById('compNoAnswerNow').textContent = counts['No contesta (En reintento)'] || 0;
       document.getElementById('compDiscardedNow').textContent = closedOut;
 
       document.getElementById('sofiaTotalSpan').textContent = bdrStats.Sofia.total;
       document.getElementById('majoTotalSpan').textContent = bdrStats.Majo.total;
+      document.getElementById('sofiaSummarySpan').textContent =
+        `${bdrStats.Sofia.meetings} reunión(es), ${bdrStats.Sofia.warm} en seguimiento y ${bdrStats.Sofia.touched} contactos activados.`;
+      document.getElementById('majoSummarySpan').textContent =
+        `${bdrStats.Majo.meetings} reunión(es), ${bdrStats.Majo.warm} en seguimiento y ${bdrStats.Majo.touched} contactos activados.`;
 
       // Sync status header
       const syncDate = payload.syncedAt ? new Date(payload.syncedAt) : new Date();
@@ -756,7 +768,8 @@
         const bdrLabel = r.bdr === 'Majo'
           ? '<span class="font-medium text-purple-700">Majo León</span>'
           : '<span class="font-medium text-brand-700">Sofía Tula</span>';
-        const canalIcon = (r.canal || '').toLowerCase().includes('llamada') ? '📞 Llamada' : '💼 LinkedIn';
+        const cLow = (r.canal || '').toLowerCase();
+        const canalIcon = cLow.includes('whatsapp') ? '💬 WhatsApp' : (cLow.includes('llamada') ? '📞 Llamada' : '💼 LinkedIn');
         const note = r.comentarios
           ? `<span class="text-slate-700">${r.comentarios}</span>`
           : `<span class="text-slate-400">En secuencia (${r.canal})</span>`;
