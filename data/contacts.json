@@ -2,8 +2,8 @@
   "mode": "live_google_sheet",
   "sourceSpreadsheetId": "1gjW9sdWtzDeejpxOMzxu4lZ8fhYbHU3aXTHs2VYBs3M",
   "sourceTab": "Base Portuaria Chile Sofi y Majo",
-  "syncedAt": "2026-12-16T16:48:46.554Z",
-  "total": 93,
+  "syncedAt": "2026-12-16T23:21:25.785Z",
+  "total": 94,
   "records": [
     {
       "id": 1,
@@ -363,7 +363,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "15/12/2026"
+      "comentarios": "15/12/2026 Majo 16/12/2026"
     },
     {
       "id": 21,
@@ -381,7 +381,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Whatsapp",
-      "comentarios": "14/12/2026 -- -- 7/12/2026"
+      "comentarios": "14/12/2026 -- -- 7/12/2026- Majo 16/12/2026 Indica que esta en reu que contactar despues"
     },
     {
       "id": 22,
@@ -417,7 +417,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "15/12/2026"
+      "comentarios": "15/12/2026 - majo 16/12/2026 No contesta"
     },
     {
       "id": 24,
@@ -453,7 +453,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Whatsapp",
-      "comentarios": "15/12/2026 -- -- 7/12/2026"
+      "comentarios": "15/12/2026 -- -- 7/12/2026 - Majo 16/12/2026"
     },
     {
       "id": 26,
@@ -507,7 +507,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "15/12/2026"
+      "comentarios": "15/12/2026 - 16/12/2026 Majo no contestan"
     },
     {
       "id": 29,
@@ -522,10 +522,10 @@
       "hasLinkedin": true,
       "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "No contesta",
-      "categoria": "No contesta (En reintento)",
+      "estadoOriginal": "Contactado",
+      "categoria": "Contactado",
       "canal": "Whatsapp",
-      "comentarios": "15/12/2026 -- -- 9/12/2026"
+      "comentarios": "15/12/2026 -- -- 9/12/2026 -  Majo 16/12/2026 Contesto la llamada solicta correo para agenar"
     },
     {
       "id": 30,
@@ -543,7 +543,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Whatsapp",
-      "comentarios": "15/12/2026 -- -- 9/12/2026"
+      "comentarios": "15/12/2026 -- -- 9/12/2026 16/12/2026 Majo no contestan"
     },
     {
       "id": 31,
@@ -561,7 +561,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Whatsapp",
-      "comentarios": "15/12/2026 -- -- 9/12/2026"
+      "comentarios": "15/12/2026 -- -- 9/12/2026 16/12/2026 Majo no contestan"
     },
     {
       "id": 32,
@@ -576,13 +576,31 @@
       "hasLinkedin": true,
       "hasHubspot": true,
       "bdr": "Sofia",
-      "estadoOriginal": "No contesta",
-      "categoria": "No contesta (En reintento)",
+      "estadoOriginal": "Contactado",
+      "categoria": "Contactado",
       "canal": "Whatsapp",
-      "comentarios": "15/12/2026 -- -- 9/12/2026"
+      "comentarios": "15/12/2026 -- -- 9/12/2026 Majo : 16/12/2026 Contesta la llamada indica que no es el encargado que me compartira el contacto de Crisitian Rojas"
     },
     {
       "id": 33,
+      "ola": "-",
+      "prioridad": "A",
+      "tipo": "Transportista",
+      "empresa": "Sotraser S.A.",
+      "cargo": "Sub gerente de Servicios conectados",
+      "nombre": "Cristian Rojas",
+      "hasEmail": true,
+      "hasPhone": true,
+      "hasLinkedin": true,
+      "hasHubspot": false,
+      "bdr": "Majo",
+      "estadoOriginal": "Contactado",
+      "categoria": "Interés / Seguimiento activo",
+      "canal": "Llamada",
+      "comentarios": "16/12/2026 MAjo Indica que contactar a otra area me comaprte los datos"
+    },
+    {
+      "id": 34,
       "ola": "1",
       "prioridad": "B",
       "tipo": "Transportista",
@@ -600,7 +618,7 @@
       "comentarios": "15/12/2026 -- -- 9/12/2026"
     },
     {
-      "id": 34,
+      "id": 35,
       "ola": "1",
       "prioridad": "B",
       "tipo": "Transportista",
@@ -618,7 +636,7 @@
       "comentarios": "15/12/2027 me indico por linkedin que no le interesa- - - 29/11/2026 No tiene teléfonos para contactarlo"
     },
     {
-      "id": 35,
+      "id": 36,
       "ola": "2",
       "prioridad": "B",
       "tipo": "Forwarder",
@@ -636,7 +654,7 @@
       "comentarios": "15/12/2027 - - - 29/11/2026 No tiene teléfonos para contactarlo"
     },
     {
-      "id": 36,
+      "id": 37,
       "ola": "1",
       "prioridad": "B",
       "tipo": "Transportista",
@@ -651,10 +669,10 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
+      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026 Majo 16/12/2026"
     },
     {
-      "id": 37,
+      "id": 38,
       "ola": "1",
       "prioridad": "B",
       "tipo": "Transportista",
@@ -669,10 +687,10 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
+      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026 Majo 16/12/2026"
     },
     {
-      "id": 38,
+      "id": 39,
       "ola": "1",
       "prioridad": "A",
       "tipo": "Transportista",
@@ -690,7 +708,7 @@
       "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
     },
     {
-      "id": 39,
+      "id": 40,
       "ola": "1",
       "prioridad": "A",
       "tipo": "Transportista",
@@ -708,7 +726,7 @@
       "comentarios": "15/12/2027 ---29/11/2026 No tiene correo, no esta creado en el crm"
     },
     {
-      "id": 40,
+      "id": 41,
       "ola": "1",
       "prioridad": "B",
       "tipo": "Transportista",
@@ -723,10 +741,10 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "15/12/2026"
+      "comentarios": "15/12/2026 Majo : 16/12/2026"
     },
     {
-      "id": 41,
+      "id": 42,
       "ola": "1",
       "prioridad": "B",
       "tipo": "Transportista",
@@ -741,10 +759,10 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Whatsapp",
-      "comentarios": "15/12/2026 -- -- 9/12/2026"
+      "comentarios": "15/12/2026 -- -- 9/12/2026 Majo : 16/12/2026"
     },
     {
-      "id": 42,
+      "id": 43,
       "ola": "1",
       "prioridad": "A",
       "tipo": "Transportista",
@@ -762,7 +780,7 @@
       "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
     },
     {
-      "id": 43,
+      "id": 44,
       "ola": "1",
       "prioridad": "B",
       "tipo": "Transportista",
@@ -780,7 +798,7 @@
       "comentarios": "15/12/2026 ---- 7/12/2026 Solo esta el número de la empresa y no contestan"
     },
     {
-      "id": 44,
+      "id": 45,
       "ola": "3",
       "prioridad": "A",
       "tipo": "Exportador (vino)",
@@ -795,10 +813,10 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026"
+      "comentarios": "15/12/2026 No contestan, número sin whatsapp.- -- 9/12/2026 - Majo : 16/12/2026"
     },
     {
-      "id": 45,
+      "id": 46,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Agente de aduana",
@@ -816,7 +834,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 46,
+      "id": 47,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Agente de aduana",
@@ -834,7 +852,7 @@
       "comentarios": "No le interesa y cuelga · 16/12/2026"
     },
     {
-      "id": 47,
+      "id": 48,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (fruta, reefer)",
@@ -852,7 +870,7 @@
       "comentarios": "Solicita correo · 16/12/2026"
     },
     {
-      "id": 48,
+      "id": 49,
       "ola": "-",
       "prioridad": "B",
       "tipo": "Gremio",
@@ -870,7 +888,7 @@
       "comentarios": "No es el encargado"
     },
     {
-      "id": 49,
+      "id": 50,
       "ola": "-",
       "prioridad": "B",
       "tipo": "Gremio",
@@ -888,7 +906,7 @@
       "comentarios": "Solicita correo 14/12/2026"
     },
     {
-      "id": 50,
+      "id": 51,
       "ola": "5",
       "prioridad": "B",
       "tipo": "Gremio",
@@ -906,7 +924,7 @@
       "comentarios": "14/12/2026 · 16/12/2026 la operadora indica que están restringidas las llamadas entrantes."
     },
     {
-      "id": 51,
+      "id": 52,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (salmón, reefer)",
@@ -924,7 +942,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 52,
+      "id": 53,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Importador (retail)",
@@ -942,7 +960,7 @@
       "comentarios": "YA NO TRABAJA EN ESTA EMPRESA AHORA ESTA LLEGO"
     },
     {
-      "id": 53,
+      "id": 54,
       "ola": "-",
       "prioridad": "B",
       "tipo": "Importador (retail)",
@@ -960,7 +978,7 @@
       "comentarios": "SE AGENDA REUNION PARA EL DIA 19 DE ENERO A LAS 12:00"
     },
     {
-      "id": 54,
+      "id": 55,
       "ola": "2",
       "prioridad": "C",
       "tipo": "Forwarder",
@@ -978,7 +996,7 @@
       "comentarios": "Indica que ya no labora en la organizacion"
     },
     {
-      "id": 55,
+      "id": 56,
       "ola": "-",
       "prioridad": "B",
       "tipo": "Forwarder",
@@ -996,7 +1014,7 @@
       "comentarios": "Nos indicaron que lo contactaramos a el reunion para el viernes 27 de noviembre a la 16:00 Hora"
     },
     {
-      "id": 56,
+      "id": 57,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador",
@@ -1014,7 +1032,7 @@
       "comentarios": "NO LE INTERESA"
     },
     {
-      "id": 57,
+      "id": 58,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (retail)",
@@ -1032,7 +1050,7 @@
       "comentarios": "Indica que ya lo revisaron y que por ahora no les interesa"
     },
     {
-      "id": 58,
+      "id": 59,
       "ola": "2",
       "prioridad": "B",
       "tipo": "Forwarder",
@@ -1050,7 +1068,7 @@
       "comentarios": "Indica que contactar a andres Valdes"
     },
     {
-      "id": 59,
+      "id": 60,
       "ola": "5",
       "prioridad": "B",
       "tipo": "Terminal",
@@ -1068,7 +1086,7 @@
       "comentarios": ""
     },
     {
-      "id": 60,
+      "id": 61,
       "ola": "-",
       "prioridad": "B",
       "tipo": "Forwarder",
@@ -1086,7 +1104,7 @@
       "comentarios": "14/12/2026 · 16/12/2026 Andres Valdes no conttesta"
     },
     {
-      "id": 61,
+      "id": 62,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (alimentos)",
@@ -1104,7 +1122,7 @@
       "comentarios": "Solicita correo patra revisar"
     },
     {
-      "id": 62,
+      "id": 63,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (forestal)",
@@ -1122,7 +1140,7 @@
       "comentarios": "Solicita correo patra revisar"
     },
     {
-      "id": 63,
+      "id": 64,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (fruta, reefer)",
@@ -1140,7 +1158,7 @@
       "comentarios": "14/12/2026 No tiene whatsapp · 16/12/2026 no contesta, sin whatsapp"
     },
     {
-      "id": 64,
+      "id": 65,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (vino y licores)",
@@ -1158,7 +1176,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 65,
+      "id": 66,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Servicios de exportación",
@@ -1176,7 +1194,7 @@
       "comentarios": "LLAMAR LUEGO SE ENCONTRABA OCUPADA"
     },
     {
-      "id": 66,
+      "id": 67,
       "ola": "2",
       "prioridad": "C",
       "tipo": "Forwarder",
@@ -1194,7 +1212,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 67,
+      "id": 68,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (alimentos)",
@@ -1212,7 +1230,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 68,
+      "id": 69,
       "ola": "1",
       "prioridad": "C",
       "tipo": "Transportista",
@@ -1230,7 +1248,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 69,
+      "id": 70,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (vehículos)",
@@ -1248,7 +1266,7 @@
       "comentarios": "16/12/2026 la contacto en whatsapp"
     },
     {
-      "id": 70,
+      "id": 71,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Importador",
@@ -1266,7 +1284,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 71,
+      "id": 72,
       "ola": "1",
       "prioridad": "C",
       "tipo": "Transportista",
@@ -1284,7 +1302,7 @@
       "comentarios": "Por ahora no le interesa quizas el otro año"
     },
     {
-      "id": 72,
+      "id": 73,
       "ola": "2",
       "prioridad": "C",
       "tipo": "Forwarder digital",
@@ -1302,7 +1320,7 @@
       "comentarios": "No responde al numero no hay whatsapp"
     },
     {
-      "id": 73,
+      "id": 74,
       "ola": "2",
       "prioridad": "B",
       "tipo": "Forwarder",
@@ -1320,7 +1338,7 @@
       "comentarios": "No hay numero · 16/12/2026 Solo esta el fijo de la empresa"
     },
     {
-      "id": 74,
+      "id": 75,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (industrial)",
@@ -1338,7 +1356,7 @@
       "comentarios": "Solicito le escriban al watsapp para ver su agenda"
     },
     {
-      "id": 75,
+      "id": 76,
       "ola": "5",
       "prioridad": "C",
       "tipo": "Terminal",
@@ -1356,7 +1374,7 @@
       "comentarios": ""
     },
     {
-      "id": 76,
+      "id": 77,
       "ola": "5",
       "prioridad": "C",
       "tipo": "Terminal",
@@ -1374,7 +1392,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 77,
+      "id": 78,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Importador (retail)",
@@ -1392,7 +1410,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 78,
+      "id": 79,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Importador (industrial)",
@@ -1410,7 +1428,7 @@
       "comentarios": "14/12/2026 · 16/12/2026"
     },
     {
-      "id": 79,
+      "id": 80,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (salmón, reefer)",
@@ -1428,7 +1446,7 @@
       "comentarios": ""
     },
     {
-      "id": 80,
+      "id": 81,
       "ola": "5",
       "prioridad": "B",
       "tipo": "Terminal",
@@ -1446,7 +1464,7 @@
       "comentarios": "No le interesa"
     },
     {
-      "id": 81,
+      "id": 82,
       "ola": "4",
       "prioridad": "B",
       "tipo": "Depósito y transporte",
@@ -1464,7 +1482,7 @@
       "comentarios": ""
     },
     {
-      "id": 82,
+      "id": 83,
       "ola": "4",
       "prioridad": "B",
       "tipo": "Depósito y transporte",
@@ -1482,7 +1500,7 @@
       "comentarios": ""
     },
     {
-      "id": 83,
+      "id": 84,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (retail)",
@@ -1500,7 +1518,7 @@
       "comentarios": "16/12/2026"
     },
     {
-      "id": 84,
+      "id": 85,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (fruta, reefer)",
@@ -1518,7 +1536,7 @@
       "comentarios": "Cualga no le interesa · 16/12/2026"
     },
     {
-      "id": 85,
+      "id": 86,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Importador (industrial)",
@@ -1536,7 +1554,7 @@
       "comentarios": ""
     },
     {
-      "id": 86,
+      "id": 87,
       "ola": "5",
       "prioridad": "B",
       "tipo": "Operador portuario",
@@ -1554,7 +1572,7 @@
       "comentarios": "14/12/2026"
     },
     {
-      "id": 87,
+      "id": 88,
       "ola": "5",
       "prioridad": "B",
       "tipo": "Operador portuario",
@@ -1572,7 +1590,7 @@
       "comentarios": "14/12/2026"
     },
     {
-      "id": 88,
+      "id": 89,
       "ola": "3",
       "prioridad": "B",
       "tipo": "Exportador (vino)",
@@ -1590,7 +1608,7 @@
       "comentarios": "Indica que ya no labora en esta area"
     },
     {
-      "id": 89,
+      "id": 90,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Exportador (vino)",
@@ -1608,7 +1626,7 @@
       "comentarios": ""
     },
     {
-      "id": 90,
+      "id": 91,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Exportador (vino)",
@@ -1626,7 +1644,7 @@
       "comentarios": "Indica que se encarga solamente de los despachos"
     },
     {
-      "id": 91,
+      "id": 92,
       "ola": "3",
       "prioridad": "C",
       "tipo": "Exportador (vino)",
@@ -1644,7 +1662,7 @@
       "comentarios": "14/12/2026"
     },
     {
-      "id": 92,
+      "id": 93,
       "ola": "2",
       "prioridad": "B",
       "tipo": "Operador logístico portuario",
@@ -1662,7 +1680,7 @@
       "comentarios": ""
     },
     {
-      "id": 93,
+      "id": 94,
       "ola": "-",
       "prioridad": "B",
       "tipo": "Operador logístico portuario",
