@@ -2,7 +2,7 @@
   "mode": "live_google_sheet",
   "sourceSpreadsheetId": "1gjW9sdWtzDeejpxOMzxu4lZ8fhYbHU3aXTHs2VYBs3M",
   "sourceTab": "Base Portuaria Chile Sofi y Majo",
-  "syncedAt": "2026-12-17T10:23:12.481Z",
+  "syncedAt": "2026-12-17T16:48:48.364Z",
   "total": 94,
   "records": [
     {
@@ -363,7 +363,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "15/12/2026 Majo 16/12/2026"
+      "comentarios": "15/12/2026 Majo 16/12/2026 Contesta y cuelga"
     },
     {
       "id": 21,
@@ -435,7 +435,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Whatsapp",
-      "comentarios": "15/12/2026 -- -- 7/12/2026"
+      "comentarios": "15/12/2026 -- -- 7/12/2026 majo 17/12/2026 No contesta"
     },
     {
       "id": 25,
@@ -1551,7 +1551,7 @@
       "estadoOriginal": "Por contactar",
       "categoria": "Por contactar",
       "canal": "1 Token Linkedin",
-      "comentarios": ""
+      "comentarios": "17/12/2026"
     },
     {
       "id": 87,
@@ -1569,7 +1569,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "14/12/2026"
+      "comentarios": "14/12/2026 · 17/12/2026"
     },
     {
       "id": 88,
@@ -1587,7 +1587,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Llamada",
-      "comentarios": "14/12/2026"
+      "comentarios": "14/12/2026 · 17/12/2026"
     },
     {
       "id": 89,
@@ -1602,7 +1602,7 @@
       "hasLinkedin": true,
       "hasHubspot": true,
       "bdr": "Majo",
-      "estadoOriginal": "No contesta",
+      "estadoOriginal": "Descartado",
       "categoria": "Descartado / Cambio cargo",
       "canal": "1 Token Linkedin",
       "comentarios": "Indica que ya no labora en esta area"
@@ -1659,7 +1659,7 @@
       "estadoOriginal": "No contesta",
       "categoria": "No contesta (En reintento)",
       "canal": "Whatsapp",
-      "comentarios": "14/12/2026"
+      "comentarios": "14/12/2026 · 17/12/2026"
     },
     {
       "id": 93,
